@@ -12,6 +12,7 @@ Advantages
 * unlimited ammunition
 * can target components
 * high chance to hit target
+* target speed has low impact on accuracy 
 
 Disadvantages
 * has to run through shields first
@@ -28,7 +29,8 @@ Advantages
 Disadvantages
 * fires second
 * limited ammunition (requires mass-storage or generators), 
-* can only target larger components, 
+* can only target larger components
+* target speed has relevant impact on accuracy  
 
 ### Missiles
 Shut larger matter/explosives/special.
@@ -45,6 +47,7 @@ Disadvantage
 * limited ammunition (requires storage) 
 * can only target module wise
 * low chance to hit target (unpredictable component hits)
+* target speed has high impact on accuracy 
 
 ### Technologies
 
