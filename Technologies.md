@@ -1,6 +1,6 @@
 Technologies are organised in a web.
 This is a circle with 4 or 5 rings (levels) and 8 sections. Think of a spider-web.
-A cell (a section of a ring) contains 1 technology on level 1, 2 on 2 and so forth.
+A cell (a section within a ring) contains 1 technology on level 1, 2 on 2 and so forth.
 The player starts by choosing a technology in the innermost ring. 
 The section the players chooses first becomes the players characteristic section.
 
@@ -10,7 +10,7 @@ What technology is superior mostly depends on the strategy of the player and how
 When a technology within a particular cell has been researched the research can be continued at all adjacent cells (same section 1 level up/down or same level/ring one section left/right).
 Research can also be continued adjacent to all cells with technologies researched earlier. 
 
-In general the cost to research a certain technology does not arise from the particular technology researched but from the base cost of the next technology that might be influenced by abilities (race properties) and capabilities (technology based properties). This base cost is multiplied by a factor depending on how the cell it is contained is relative to the cell the previous research had been made.
+In general the cost to research a certain technology does not arise from the particular technology researched but from the base cost of the next technology that increases with the number of technologies already researched. The base cost might be influenced by abilities (race properties) and capabilities (technology based properties). This base cost is multiplied by a factor depending on how the cell it is contained is relative to the cell the previous research had been made.
 
 * **1/2x** for technologies within the same cell the latest research had been made
 * **1x** for technologies in cells directly adjacent to the latest researched cell
