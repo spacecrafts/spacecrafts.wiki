@@ -5,7 +5,7 @@ So each section covers 15 technologies (1+2+3+4+5=15).
 The player starts by choosing one of the technologies in the innermost ring. 
 The section the players chooses first becomes the players characteristic section.
 
-The inner ring contain the most fundamental technologies, the outer ring contains the most special technologies. No technology should however be considered especially advanced or especially basic. 
+The inner ring contain the most fundamental technologies (wide scope), the outer ring contains the most specialised technologies (narrow scope). No technology should however be considered especially advanced or especially basic. 
 What technology is superior mostly depends on the strategy of the player and how well it fits into the sum of choices made over time. The whole is not the sum of its parts but the product of their interaction!
 
 When a technology within a particular cell has been researched the research can be continued at all adjacent cells (same section 1 level up/down or same level/ring one section left/right).
