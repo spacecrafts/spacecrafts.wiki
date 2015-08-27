@@ -64,3 +64,7 @@ In no particular order (yet)
 In no particular order (yet)
 - shift-frequency-oscillator: constantly changes shield frequency so that scanners can no longer make shields non-effective by reading their frequency
 - field-scanner: allows to get insights about all kinds of force-fields like shields or tractor-beams. Insight make them less or non-effective.
+
+##### Automation
+In no particular order (yet)
+- off-line targeting system: allows to fire weapons in the case of lost control, however targets will be determined automatically by the system. directed fire is not possible.
