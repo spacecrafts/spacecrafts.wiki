@@ -20,6 +20,8 @@ Required to travel between galaxies
 ##### jamming transmitter
 Transmits "noise" that disallows entering hyper or wrap space as no proper measurements of jump conditions are possible. 
 
+
+
 ### Survival
 ##### antimatter-field (shield)
  _advantage:_ protects even against mass based weapons
@@ -28,16 +30,29 @@ Transmits "noise" that disallows entering hyper or wrap space as no proper measu
 ##### impulse wave
 Creates a strong wave around the source that will deflect most matter based weapons but also makes it impossible for the source to use mass based weapons or any other technology that requires an unimpeded zone outside of the source (like scanners, targeting systems etcetera)
 
+
+
 ### Intelligence
-##### shift-frequency-oscillator
+##### Shift-Frequency-Oscillator
 constantly changes shield frequency so that scanners can no longer make shields non-effective by reading their frequency
 
-##### field-scanner
+##### Field-Scanner
 allows to get insights about all kinds of force-fields like shields or tractor-beams. Insight make them less or non-effective.
 
+##### Crystal Computer
+
+##### Quantum Computer
+
+
+
 ### Automation
-##### off-line targeting system
- allows to fire weapons in the case of lost control, however targets will be determined automatically by the system. directed fire is not possible.
+##### Off-line Targeting System
+allows to fire weapons in the case of lost control, however targets will be determined automatically by the system. directed fire is not possible.
+
+##### Repair Drone
+repairs damaged systems during combat
+
+
 
 ### Population
 ##### biospheres
