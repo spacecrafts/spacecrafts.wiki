@@ -23,3 +23,13 @@ This mechanics reflect two principles:
 
 1. The more related a problem is to the area just completed the easier it is to understand
 2. The world gets more complex with the number of technologies. With every technology added it gets harder to add yet another one into a coherent whole.
+
+The 8 sections or fields are (in clockwise order)
+
+* **Mining & Trading**
+* **Intelligence**
+* **Population**
+* **Defence**
+* **Construction**
+* **Power**
+* **Production/Technization** 
