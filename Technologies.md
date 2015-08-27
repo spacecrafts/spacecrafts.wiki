@@ -41,19 +41,6 @@ Their order is of importance as it influences what sections are related to each 
 
 Technologies that attract leaders or improve research itself are scattered among all sections in a way so that they are not adjacent.
 
-##### Weaponry
-In no particular order (yet)
-- laser-beam (energy)
-  _advantage:_ damage increases with power and lens technology, fires first, unlimited ammunition, easy to target exactly
-  _disadvantage:_ has to run through shields first, cannot fire without energy
-- matter-catapult (mass)
-  _advantage:_ damage directly effects armour or structure, can fire without energy
-  _disadvantage:_ fires second, limited ammunition (requires mass-storage or generators), can only target larger components
-- rocket (explosive missile)
-  _advantage:_ high damage, can damage multiple components, damage directly effects armour or structure, can fire without energy
-  _disadvantage:_ fires last, limited ammunition (requires storage), can only target module wise, unpredictable component hits
-- particle-cannon (mass) a matter cannon that fires like a beam (first, unlimited ammunition, can target components)
-
 ##### Survival
 In no particular order (yet)
 - antimatter-field (shield)
