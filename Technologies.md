@@ -32,4 +32,4 @@ The 8 sections or fields are (in clockwise order)
 * **Defence**
 * **Construction**
 * **Power**
-* **Production/Technization** 
+* **Automation** 
