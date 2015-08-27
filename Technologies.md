@@ -32,4 +32,7 @@ The 8 sections or fields are (in clockwise order)
 * **Defence**
 * **Construction**
 * **Power**
-* **Automation** 
+* **Automation**
+* **Offence**
+
+Their order is of importance as it influences what sections are related to each other and thereby easier to integrate into a strategy.
