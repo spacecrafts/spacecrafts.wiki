@@ -27,7 +27,7 @@ This mechanics reflect two principles:
 
 The 8 sections or fields are (in clockwise order)
 
-* **Mining & Trading** (resource detection, resource mining and storage, trading capabilities)
+* **Mining & Trading** (rare materials detection, mining and storage; trading)
 * **Power** (energy, drives, ...blur and cover fields?)
 * **Population** (farming, housing, ...; about the capacity)
 * **Survival** (armour, shields and other equipment to help survive)
