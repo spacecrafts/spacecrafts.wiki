@@ -29,7 +29,7 @@ The 8 sections or fields are (in clockwise order)
 
 * **Mining & Trading** (rare materials detection, mining and storage; trading)
 * **Power** (energy, drives, ...blur and cover fields?)
-* **Population** (farming, housing, ...; about the capacity)
+* **Population** (farming, housing, leaders ...; about the capacity)
 * **Survival** (armour, shields and other equipment to help survive)
 * **Construction** (materials, ... ; about the size)
 * **Intelligence** (computers, espionage, scanners, ...)
