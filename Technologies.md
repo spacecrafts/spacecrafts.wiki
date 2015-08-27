@@ -44,7 +44,13 @@ Technologies that attract leaders or improve research itself are scattered among
 ##### Weaponry
 In no particular order (yet)
 - laser-beam (energy)
+  _advantage:_ damage increases with power and lens technology, fires first, unlimited ammunition, easy to target exactly
+  _disadvantage:_ has to run through shields first 
 - matter-catapult (mass)
+  _advantage:_ damage directly effects armour or structure
+  _disadvantage:_ fires second, limited ammunition (requires mass-storage or generators), can only target larger components
+- rocket (explosive missile)
+  _advantage:_ high damage, can damage multiple components, damage directly effects armour or structure
+  _disadvantage:_ fires last, limited ammunition (requires storage), can only target module wise, unpredictable component hits
 - photon-cannon (mass)
 - electron-cannon (mass)
-- rocket (explosive missile)
