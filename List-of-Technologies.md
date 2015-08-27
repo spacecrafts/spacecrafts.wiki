@@ -1,3 +1,22 @@
+### Power
+##### Nuclear Reactor
+
+##### Fusion Reactor
+
+##### X-Reactor
+
+##### Orbital Drive
+Allows to lift from surface and stay in orbit
+
+##### Impulse Drive
+Required to maneuver in battles. 
+
+##### Hyper Drive
+Required to travel between stars
+
+##### Wrap Drive
+Required to travel between galaxies
+
 ### Survival
 ##### antimatter-field (shield)
  _advantage:_ protects even against mass based weapons
