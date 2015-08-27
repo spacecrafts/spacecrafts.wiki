@@ -40,18 +40,3 @@ The 8 sections or fields are (in clockwise order)
 Their order is of importance as it influences what sections are related to each other and thereby easier to integrate into a strategy.
 
 Technologies that attract leaders or improve research itself are scattered among all sections in a way so that they are not adjacent.
-
-##### Survival
-In no particular order (yet)
-- antimatter-field (shield)
- _advantage:_ protects even against mass based weapons
- _disadvantage:_ high energy consumption
-
-##### Intelligence
-In no particular order (yet)
-- shift-frequency-oscillator: constantly changes shield frequency so that scanners can no longer make shields non-effective by reading their frequency
-- field-scanner: allows to get insights about all kinds of force-fields like shields or tractor-beams. Insight make them less or non-effective.
-
-##### Automation
-In no particular order (yet)
-- off-line targeting system: allows to fire weapons in the case of lost control, however targets will be determined automatically by the system. directed fire is not possible.
