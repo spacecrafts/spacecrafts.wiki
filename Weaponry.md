@@ -1,4 +1,4 @@
-### Types of Weapons
+Types of Weapons
 * Beams (energy)
 * Cannons (mass)
 * Missiles (explosives/special)
