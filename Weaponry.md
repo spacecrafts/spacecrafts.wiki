@@ -1,7 +1,7 @@
 ### Types of Weapons
 * Beams (energy)
 * Cannons (mass)
-* Rockets (missile)
+* Missiles (explosives/special)
 
 ### Beams
 Shut rays of energy.
@@ -31,7 +31,7 @@ Disadvantages
 * can only target larger components, 
 
 ### Missiles
-Shut larger matter/explosives.
+Shut larger matter/explosives/special.
 
 Advantages
 * high damage
