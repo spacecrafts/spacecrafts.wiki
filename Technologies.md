@@ -18,3 +18,8 @@ In general the cost to research a certain technology does not arise from the par
 * **2x** for technologies adjacent to any previously researched cell (and not in the player's sector)
 
 This creates a tension. Staying in a cell speeds up research but at the same time the player becomes a specialist in only that particular area what might expose overall weaknesses. Moving on a continuing path through the web also speeds up research compared to jumping around continuing at different ends. The choice of path becomes strategic both with respect to the costs and the tactics. Players can specialise a field or strive for balanced generalist profile. The player's field/section of choice gives the player the possibility to jump with the path without paying 2x penalty factor when continuing with technologies in that section. Thereby the initial choice can be made to support path sequences starting from a particular section. 
+
+This mechanics reflect two principles:
+
+1. The more related a problem is to the area just completed the easier it is to understand
+2. The world gets more complex with the number of technologies. With every technology added it gets harder to add yet another one into a coherent whole.
