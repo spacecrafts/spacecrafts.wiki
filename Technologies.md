@@ -38,3 +38,10 @@ The 8 sections or fields are (in clockwise order)
 
 Their order is of importance as it influences what sections are related to each other and thereby easier to integrate into a strategy.
 
+##### Weaponry
+In no particular order (yet)
+- laser-beam (energy)
+- matter-catapult (mass)
+- photon-cannon (mass)
+- electron-cannon (mass)
+- rocket (explosive missile)
