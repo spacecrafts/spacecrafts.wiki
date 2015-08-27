@@ -1,7 +1,8 @@
 Technologies are organised in a web.
 This is a circle with 4 or 5 rings (levels) and 8 sections. Think of a spider-web.
 A cell (a section within a ring) contains 1 technology on level 1, 2 on 2 and so forth.
-The player starts by choosing a technology in the innermost ring. 
+So each section covers 15 technologies (1+2+3+4+5=15). 
+The player starts by choosing one of the technologies in the innermost ring. 
 The section the players chooses first becomes the players characteristic section.
 
 The inner ring contain the most fundamental technologies, the outer ring contains the most special technologies. No technology should however be considered especially advanced or especially basic. 
@@ -36,3 +37,4 @@ The 8 sections or fields are (in clockwise order)
 * **Weaponry** (beams, mass-catapults, rockets)
 
 Their order is of importance as it influences what sections are related to each other and thereby easier to integrate into a strategy.
+
