@@ -26,13 +26,13 @@ This mechanics reflect two principles:
 
 The 8 sections or fields are (in clockwise order)
 
-* **Mining & Trading**
-* **Power**
-* **Population**
-* **Protection**
-* **Construction**
-* **Intelligence**
-* **Automation**
-* **Weaponry**
+* **Mining & Trading** (resource detection, resource mining and storage, trading capabilities)
+* **Power** (energy, drives, ...)
+* **Population** (farming, housing, ...)
+* **Survival** (armour, shields and other equipment to help survive)
+* **Construction** (materials, ... ; about the size)
+* **Intelligence** (computers, espionage, scanners, ...)
+* **Automation** (about the speed or prod-points/worker, robotics, ...)
+* **Weaponry** (beams, mass-catapults, rockets)
 
 Their order is of importance as it influences what sections are related to each other and thereby easier to integrate into a strategy.
