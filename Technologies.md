@@ -27,12 +27,12 @@ This mechanics reflect two principles:
 The 8 sections or fields are (in clockwise order)
 
 * **Mining & Trading**
-* **Intelligence**
-* **Population**
-* **Defence**
-* **Construction**
 * **Power**
+* **Population**
+* **Protection**
+* **Construction**
+* **Intelligence**
 * **Automation**
-* **Offence**
+* **Weaponry**
 
 Their order is of importance as it influences what sections are related to each other and thereby easier to integrate into a strategy.
