@@ -52,5 +52,4 @@ In no particular order (yet)
 - rocket (explosive missile)
   _advantage:_ high damage, can damage multiple components, damage directly effects armour or structure
   _disadvantage:_ fires last, limited ammunition (requires storage), can only target module wise, unpredictable component hits
-- photon-cannon (mass)
-- electron-cannon (mass)
+- particle-cannon (mass) a matter cannon that fires like a beam (first, unlimited ammunition, can target components)
