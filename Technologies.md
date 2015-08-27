@@ -53,3 +53,14 @@ In no particular order (yet)
   _advantage:_ high damage, can damage multiple components, damage directly effects armour or structure
   _disadvantage:_ fires last, limited ammunition (requires storage), can only target module wise, unpredictable component hits
 - particle-cannon (mass) a matter cannon that fires like a beam (first, unlimited ammunition, can target components)
+
+##### Survival
+In no particular order (yet)
+- antimatter-field (shield)
+ _advantage:_ protects even against mass based weapons
+ _disadvantage:_ high energy consumption
+
+##### Intelligence
+In no particular order (yet)
+- shift-frequency-oscillator: constantly changes shield frequency so that scanners can no longer make shields non-effective by reading their frequency
+- field-scanner: allows to get insights about all kinds of force-fields like shields or tractor-beams. Insight make them less or non-effective.
