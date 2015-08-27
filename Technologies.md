@@ -1,7 +1,7 @@
 Technologies are organised in a web.
-This is a circle with 4 or 5 rings (levels) and 8 sections. Think of a spider-web.
+This is a circle with 5 rings (levels) and 8 sections. Think of a spider-web.
 A cell (a section within a ring) contains 1 technology on level 1, 2 on 2 and so forth.
-So each section covers 15 technologies (1+2+3+4+5=15). 
+So each section covers 15 technologies (1+2+3+4+5=15). All in all there are 120 techs (8*15=120).
 The player starts by choosing one of the technologies in the innermost ring. 
 The section the players chooses first becomes the players characteristic section.
 
