@@ -7,7 +7,7 @@ Types of Weapons
 Shut rays of energy.
 
 Advantages
-* first first
+* fires first
 * damage increases with power and lens technology
 * unlimited ammunition
 * can target components
