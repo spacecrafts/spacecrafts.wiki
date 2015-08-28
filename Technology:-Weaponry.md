@@ -56,18 +56,18 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 ### Technologies
 (in bold: level/ring; x- is used for yet unknown names)
 
-* **1** rocket (explosive missile)
-* **2** laser-beam (energy)
+* **1** rocket (explosive, missile)
+* **2** laser (beam)
 * **2** mass-gun (mass)
 * **3** particle-cannon (mass+energy) a matter cannon that fires like a beam as particles are the ammunition (first, unlimited ammunition, can target components, requires energy to fire!)
 * **3** ???
 * **3** ???
-* **4** x-beam (energy) more powerful laser that requires rare materials
-* **4** x-cannon (mass) more powerful cannon that requires rare materials
-* **4** x-missile (missile) more powerful missile that requires rare materials 
+* **4** Phaser (beam) more powerful laser that requires rare materials
+* **4** Plasma-cannon (mass+energy) more powerful cannon that requires rare materials
+* **4** Plasma torpedo (missile) more powerful missile that requires rare materials 
 * **4** ???
-* **5** tractor-beam (energy; largely increases the accuracy and chance to hit)
-* **5** self-destruct mechanism (explosive) allows to destroy a ship when it has been disabled; requires ability to use like honour and valour.
-* **5** ???
+* **5** Tractor-beam (energy; largely increases the accuracy and chance to hit)
+* **5** Self-destruct Mechanism (explosive) allows to destroy a ship when it has been disabled; requires ability to use like honour and valour.
+* **5** Disruptor (beam) less damage to shields, more damage to matter
 * **5** ???
 * **5** ???
