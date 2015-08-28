@@ -1,26 +1,67 @@
 ### Shields
 A spaceship can have shield systems that uses energy to create some sort of field able to weaken the impact of some weapons. Most fields especially work against beam weapons. While a spaceship can be equipped with multiple shield system only one can be active at a time as the field otherwise would interfere with each other. But multiple system do give options to choose the best defence against a particular attacker.
 
-##### Deflector-field 
-A shield that reflects 25% (or so) of beam damage back to the beam weapon.
-
-##### Absorber Field
+##### 1 Absorber Field
 Reduces damage by a fix amount as long as the field is kept up. 
-The rest of the damage hits target as usual.
+The rest of the damage hits target as usual. The field works like a particle cloud that harmonises automatically. 
 
 Advantages
-* high ratio of energy required/damage absorbed
+* low ratio of energy required/damage absorbed
+* high recharge rate
 
 Disadvantages
 * most weapons partially go through the field and cause hull damage
 
-##### Antimatter-field (shield)
+##### 2 Force Field
+Reduces damage relative to the strength of the field.
+The amount damage absorbed correlates with the degree the field is weakened.
+The field works as a whole.
+
 Advantages
-* protects even against mass based weapons
+* can absorb up to 100% of the damage
+
+Disadvantages
+* medium ratio of energy required/damage absorbed
+* medium recharge rate
+
+##### 3 Antimatter Field
+An absorber field like shield consisting of anti-matter.
+
+Advantages
+* protects against beams and matter based weapons
 
 Disadvantage
-* high energy consumption
+* high ratio of energy required/damage absorbed
+* low recharge rate
 
-##### Field Buffer
+##### 3 Deflector-field 
+A shield quite similar to the absorber field that reflects 25% (or so) of beam damage and sends it back to the beam weapon.
+
+Advantages
+* hits attacker back
+
+Disadvantages
+* most weapons partially go through the field and cause hull damage
+
+##### 4 Cloaking Field
+
+Advantages
+* attacks before all other ships with all its weapons
+* when cloaked only beams can be used to respond attacks, targeting is not possible
+
+Disadvantages
+* no protection against damage
+* works only undamaged and supplied with sufficient energy
+
+##### 4 Particle Field
+A field of different particles and molecules that confuses sensors and scanners.
+
+Advantages
+* reduces effectiveness of scanners and sensors, thereby damage in general and targeting separate components in particular
+
+Disadvantages
+* no protection against damage
+
+##### 4 Field Buffer
 An addition to a shield system. Allows to create a strong impulse wave instead of a steady field that does increase the protection effect by some factor (like times 5 or so) for 1 turn. Afterwards the shields go down to zero and have to rebuild by their usual increments over time (turns).
 When using the field buffer to create an impulse wave the source can neither attach nor use scanners or similar equipment.
