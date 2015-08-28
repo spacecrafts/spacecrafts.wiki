@@ -14,6 +14,7 @@ Advantages
 * high chance to hit target
 * target speed has low impact on accuracy
 * damage upgrades automatically with lens technology
+* can be turbo-charged
 
 Disadvantages
 * has to run through shields first
@@ -60,7 +61,7 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **2** laser (beam)
 * **2** mass-gun (mass)
 * **3** particle-cannon (mass+energy) a matter cannon that fires like a beam as particles are the ammunition (first, unlimited ammunition, can target components, requires energy to fire!)
-* **3** Turbo-laser (beam) shoots twice on the same target. While each shoot has less damage the sum is higher as long as target has no shields. With shields the fix damage prevented by them also doubles whereby the turbo-laser becomes less effective as the laser.
+* **3** Turbo-charger (beam) attachment to any beam weapon
 * **3** ???
 * **4** Phaser (beam) more powerful laser that requires rare materials
 * **4** Plasma-cannon (mass+energy) more powerful cannon that requires rare materials
@@ -71,3 +72,9 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **5** Disruptor (beam) less damage to shields, more damage to matter
 * **5** ???
 * **5** ???
+
+#### 3 Turbo-charger
+Attachment to any beam weapon adding an optional mode where the weapon shoots twice on the same target.
+While each shoot than has less damage the sum is higher as long as target has no shields. With operating shields the fix damage reduction by the shields also doubles whereby the turbo-mode becomes less effective. 
+
+The charger has to have 1/4 of the slots as the weapon it is attached to.
