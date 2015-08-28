@@ -4,10 +4,14 @@ There are different kind of drives used in different modes of operation.
 * orbital drive (surface - orbit)
 * impulse drive (combat, surface - orbit)
 * hyper drive (interstellar travel)
-* wrap drive (inter-galaxy travel)
+* wrap drive (inter-galactic travel)
 
 The maximum speed and distance of a spaceship does not depend on ever renewing technologies but on the size/capacity of the particular kind of drive in use for the kind of movement in question. 
 For example to be faster in battles one has to build a number of impulse drives into a ship such that the ratio the number of slots that are impulse drives compared to the total number of slots is high. Each drive slot has a fixed amount of energy consumption. 
+
+* a strong impulse drive increases chance that weapons miss their target when attacked, decreases risk to be disabled by tractor beams and such
+* a strong hyper drive allows for faster and more distant interstellar travel. so approximately the maximum distance takes constant amount of time.
+* a strong wrap drive works the same just for inter-galactic travels
 
 ###### Drive-Positioning
 Drives have to be placed on the border slots of a module facing an outer edge of a ship.
