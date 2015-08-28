@@ -6,7 +6,7 @@ There are different kind of drives used in different modes of operation.
 * hyper drive (interstellar travel)
 * wrap drive (inter-galaxy travel)
 
-The maximum speed and distance of a spaceship thereby does not depend on ever renewing technologies but on the size/capacity of the particular kind of drive in use for the kind of movement in question. 
+The maximum speed and distance of a spaceship does not depend on ever renewing technologies but on the size/capacity of the particular kind of drive in use for the kind of movement in question. 
 For example to be faster in battles one has to build a number of impulse drives into a ship such that the ratio the number of slots that are impulse drives compared to the total number of slots is high. Each drive slot has a fixed amount of energy consumption. 
 
 ###### Drive-Positioning
