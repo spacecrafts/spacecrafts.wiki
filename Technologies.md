@@ -32,7 +32,7 @@ The 8 sections or fields are (in clockwise order)
 * **Population** (farming, housing, leaders ...; about the capacity)
 * **Survival** (armour, shields and other equipment to help survive)
 * **Construction** (materials, ... ; about the size)
-* **Intelligence** (computers, espionage, scanners, ...)
+* **Intelligence** (computers, espionage, scanners, communication, ...)
 * **Automation** (about the speed or prod-points/worker, robotics, ...)
 * **Weaponry** (beams, mass-catapults, rockets)
 
