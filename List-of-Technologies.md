@@ -31,7 +31,6 @@ Transmits "noise" that disallows entering hyper or wrap space as no proper measu
 Creates a strong wave around the source that will deflect most matter based weapons but also makes it impossible for the source to use mass based weapons or any other technology that requires an unimpeded zone outside of the source (like scanners, targeting systems etcetera)
 
 
-
 ### Intelligence
 ##### Shift-Frequency-Oscillator
 constantly changes shield frequency so that scanners can no longer make shields non-effective by reading their frequency
@@ -52,7 +51,8 @@ allows to fire weapons in the case of lost control, however targets will be dete
 ##### Repair Drone
 repairs damaged systems during combat
 
-
+##### Damage Control System
+Repairs all damage automatically after 1 turn.
 
 ### Population
 ##### Biospheres
