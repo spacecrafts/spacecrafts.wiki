@@ -32,3 +32,6 @@ The different types of reactors represent different trade-offs for the dimension
 
 A reactor might deliver lots of energy but have a high risk to malfunction or even explode.
 Another one might deliver less energy but is able to work at reduced levels when damaged without a risk to ever explode. Yet another one might have a more balanced profile but does require rare materials to build.
+
+###### Reactor-Banks
+Similar to drives reactors can be clustered into a bank, a compound composed of the same type of reactor slots working as a whole. In contrast to drive-banks a reactor-bank may have any shape as long as all slots are directly connected.
