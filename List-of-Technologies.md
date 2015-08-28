@@ -55,8 +55,11 @@ repairs damaged systems during combat
 
 
 ### Population
-##### biospheres
-food and living for 1 unit of population possible to use anywhere and everywhere
+##### Biospheres
+food and living for 1 unit of population (per slot) possible to use anywhere and everywhere
+
+##### Habitat Dome
+A (large) dome that ...
 
 ##### flora & fauna research centre
 allows to build farms on planets usually not suitable for it. improves research in general.
