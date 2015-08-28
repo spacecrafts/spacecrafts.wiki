@@ -70,11 +70,23 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **5** Tractor-beam (energy; largely increases the accuracy and chance to hit)
 * **5** Self-destruct Mechanism (explosive) allows to destroy a ship when it has been disabled; requires ability to use like honour and valour.
 * **5** Disruptor (beam) less damage to shields, more damage to matter
-* **5** ???
+* **5** Stasis-Sphere
 * **5** ???
 
 #### 3 Turbo-charger
 Attachment to any beam weapon adding an optional mode where the weapon shoots twice on the same target.
-While each shoot than has less damage the sum is higher as long as target has no shields. With operating shields the fix damage reduction by the shields also doubles whereby the turbo-mode becomes less effective. 
+While each shoot than has less damage the sum is higher as long as target has no shields. With operating shields the fix damage reduction by the shields also doubles whereby the turbo-mode becomes less effective.
+
+##### 5 Stasis-Sphere
+Creates a sphere around the target that shifts it out of the time continuum. 
+The target effectively cannot move, attack or be attacked. Until the sphere bursts the target basically is gone.
+
+Advantages
+* Can disable targets independent of its shield or hull strength
+
+Disadvantages
+* Energy required increases with target size 
+* Can only target "slow" targets (tractor-beam may help here)
+* Does not damage the target
 
 The charger has to have 1/4 of the slots as the weapon it is attached to.
