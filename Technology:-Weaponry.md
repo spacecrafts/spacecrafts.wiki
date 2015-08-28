@@ -70,7 +70,7 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **5** Tractor-beam (energy; largely increases the accuracy and chance to hit)
 * **5** Self-destruct Mechanism (explosive) allows to destroy a ship when it has been disabled; requires ability to use like honour and valour.
 * **5** Disruptor (beam) less damage to shields, more damage to matter
-* **5** Stasis-Sphere
+* **5** Stasis-Sphere (last)
 * **5** ???
 
 #### 3 Turbo-charger
@@ -88,5 +88,6 @@ Disadvantages
 * Energy required increases with target size 
 * Can only target "slow" targets (tractor-beam may help here)
 * Does not damage the target
+* attacks last
 
 The charger has to have 1/4 of the slots as the weapon it is attached to.
