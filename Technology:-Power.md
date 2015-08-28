@@ -10,4 +10,4 @@ For example to be faster in battles one has to build a number of impulse drives 
 
 ##### Drive-Banks
 Drives have to be placed on the border slots of a module facing an outer edge of a ship. From there they can be stacked vertically or horizontally to form a drive-bank. Banks have a additional bonus to the normal accumulation through the sheer number of drives in the bank. With each drive in a bank the overall  power increases by additional 5% (or so). So a bank with 3 members has +15% to the sum of their power and so forth.
-However a bank also means that only all drives can be used as a whole. Without sufficient energy the non of the drives in bank will work. Therefore it can be an advantage to not build banks or to have several smaller, independent banks.
+However a bank also means that only all drives can be used as a whole. Without sufficient energy non of the drives in a bank will work. Therefore it can be an advantage to not build banks or to have several smaller, independent banks.
