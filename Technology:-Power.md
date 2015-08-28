@@ -21,3 +21,12 @@ Orbital and impulse drives are expected at the end of a ship, the point behind i
 Drives have to be placed on the border slots of a module facing an outer edge of a ship. From there they can be stacked vertically or horizontally to form a drive-bank. Banks have a additional bonus to the normal accumulation through the sheer number of drives in the bank. With each drive in a bank the overall  power increases by additional 5% (or so). So a bank with 3 members has +15% to the sum of their power and so forth.
 However a bank also means that only all drives can be used as a whole. Without sufficient energy non of the drives in a bank will work. Therefore it can be an advantage to not build banks or to have several smaller, independent banks.
 
+
+### Reactors
+Reactors produce energy. Almost everything in a spaceship requires energy to work properly. Low energy levels lead to ineffective or malfunctioning components. So each spaceship requires at least one reactor.
+The different types of reactors represent different trade-offs for the dimensions:
+* required space per energy output
+* robustness 
+* requirement of rare materials
+A reactor might deliver lots of energy but have a high risk to malfunction or even explode.
+Another one might deliver less energy but is able to work at reduced levels when damaged without a risk to ever explode. Yet another one might have a more balanced profile but does require rare materials to build.
