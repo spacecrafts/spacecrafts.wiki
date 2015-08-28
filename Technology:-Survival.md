@@ -7,7 +7,7 @@ The rest of the damage hits target as usual. The field works like a particle clo
 
 Advantages
 * low ratio of energy required/damage absorbed
-* high recharge rate
+* high recovery rate
 
 Disadvantages
 * most weapons partially go through the field and cause hull damage
@@ -22,7 +22,7 @@ Advantages
 
 Disadvantages
 * medium ratio of energy required/damage absorbed
-* medium recharge rate
+* medium recovery rate
 
 
 ##### 2 Particle Field
@@ -43,7 +43,7 @@ Advantages
 
 Disadvantage
 * high ratio of energy required/damage absorbed
-* low recharge rate
+* low recovery rate
 
 
 ##### 3 Deflector-field 
@@ -51,6 +51,7 @@ A shield quite similar to the absorber field that reflects 25% (or so) of beam d
 
 Advantages
 * hits attacker back
+* high recovery rate
 
 Disadvantages
 * most weapons partially go through the field and cause hull damage
@@ -72,3 +73,7 @@ Disadvantages
 ##### 4 Field Buffer
 An addition to a shield system. Allows to create a strong impulse wave instead of a steady field that does increase the protection effect by some factor (like times 5 or so) for 1 turn. Afterwards the shields go down to zero and have to rebuild by their usual increments over time (turns).
 When using the field buffer to create an impulse wave the source can neither attach nor use scanners or similar equipment.
+
+##### 5 Field Capacitor
+Components attached to a shield to increase the recovery rate of the field.
+The more slots of field capacitors are attached the faster the field recovers during combat.
