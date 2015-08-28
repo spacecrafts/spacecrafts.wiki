@@ -8,6 +8,7 @@ The rest of the damage hits target as usual. The field works like a particle clo
 Advantages
 * low ratio of energy required/damage absorbed
 * high recovery rate
+* protects against tractor-beam 
 
 Disadvantages
 * most weapons partially go through the field and cause hull damage
@@ -19,6 +20,7 @@ The field works as a whole.
 
 Advantages
 * can absorb up to 100% of the damage
+* protects against tractor-beam
 
 Disadvantages
 * medium ratio of energy required/damage absorbed
@@ -30,6 +32,7 @@ A field of different particles and molecules that confuses sensors and scanners.
 
 Advantages
 * reduces effectiveness of scanners and sensors, thereby damage in general and targeting separate components in particular
+* protects against tractor-beam
 
 Disadvantages
 * no protection against damage
@@ -40,6 +43,7 @@ An absorber field like shield consisting of anti-matter.
 
 Advantages
 * protects against beams and matter based weapons
+* protects against tractor-beam
 
 Disadvantage
 * high ratio of energy required/damage absorbed
@@ -52,6 +56,7 @@ A shield quite similar to the absorber field that reflects 25% (or so) of beam d
 Advantages
 * hits attacker back
 * high recovery rate
+* protects against tractor-beam
 
 Disadvantages
 * most weapons partially go through the field and cause hull damage
