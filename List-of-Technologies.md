@@ -23,6 +23,10 @@ Transmits "noise" that disallows entering hyper or wrap space as no proper measu
 
 
 ### Survival
+
+##### Deflector-field (shield)
+A shield that reflects 25% (or so) of beam damage back to the beam weapon.
+
 ##### antimatter-field (shield)
  _advantage:_ protects even against mass based weapons
  _disadvantage:_ high energy consumption
