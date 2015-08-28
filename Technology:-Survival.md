@@ -70,7 +70,7 @@ Disadvantages
 * no protection against damage
 * works only undamaged and supplied with sufficient energy
 
-##### 4 Field Buffer
+##### 4 Spike Generator
 An addition to a shield system. Allows to create a strong impulse wave instead of a steady field that does increase the protection effect by some factor (like times 5 or so) for 1 turn. Afterwards the shields go down to zero and have to rebuild by their usual increments over time (turns).
 When using the field buffer to create an impulse wave the source can neither attach nor use scanners or similar equipment.
 
