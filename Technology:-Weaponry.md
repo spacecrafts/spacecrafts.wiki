@@ -3,8 +3,8 @@ Types of Weapons
 * Cannons (mass)
 * Missiles (explosives/special)
 
-### Beams
-Shut rays of energy.
+### Beams/Rays
+Shoots rays of energy.
 
 Advantages
 * fires first
@@ -20,7 +20,7 @@ Disadvantages
 * cannot fire without energy
 
 ### Cannons
-Shut smaller mass/matter projectiles.
+Shoots smaller mass/matter projectiles.
 
 Advantages
 * damage ignores shields
@@ -34,7 +34,7 @@ Disadvantages
 * target speed has relevant impact on accuracy  
 
 ### Missiles
-Shut larger matter/explosives/special.
+Shoots larger matter/explosives/special.
 
 Advantages
 * high damage
@@ -60,7 +60,7 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **2** laser (beam)
 * **2** mass-gun (mass)
 * **3** particle-cannon (mass+energy) a matter cannon that fires like a beam as particles are the ammunition (first, unlimited ammunition, can target components, requires energy to fire!)
-* **3** ???
+* **3** Turbo-laser (beam) shoots twice on the same target. While each shoot has less damage the sum is higher as long as target has no shields. With shields the fix damage prevented by them also doubles whereby the turbo-laser becomes less effective as the laser.
 * **3** ???
 * **4** Phaser (beam) more powerful laser that requires rare materials
 * **4** Plasma-cannon (mass+energy) more powerful cannon that requires rare materials
