@@ -24,6 +24,8 @@ However a bank also means that only all drives can be used as a whole. Without s
 
 ### Reactors
 Reactors produce energy. Almost everything in a spaceship requires energy to work properly. Low energy levels lead to ineffective or malfunctioning components. So each spaceship requires at least one reactor.
+To increase fail-safety it is often a good idea to have more than one reactor. Special purpose reactors like extra ones only connected to weapons or shields might help to survive in battle.
+
 The different types of reactors represent different trade-offs for the dimensions:
 
 * required space per energy output
