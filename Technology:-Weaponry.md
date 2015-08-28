@@ -8,11 +8,12 @@ Shut rays of energy.
 
 Advantages
 * fires first
-* damage increases with power and lens technology
+* damage proportional to energy supply
 * unlimited ammunition
 * can target components
 * high chance to hit target
-* target speed has low impact on accuracy 
+* target speed has low impact on accuracy
+* damage upgrades automatically with lens technology
 
 Disadvantages
 * has to run through shields first
