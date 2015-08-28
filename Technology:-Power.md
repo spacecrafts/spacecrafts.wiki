@@ -25,8 +25,10 @@ However a bank also means that only all drives can be used as a whole. Without s
 ### Reactors
 Reactors produce energy. Almost everything in a spaceship requires energy to work properly. Low energy levels lead to ineffective or malfunctioning components. So each spaceship requires at least one reactor.
 The different types of reactors represent different trade-offs for the dimensions:
+
 * required space per energy output
 * robustness 
 * requirement of rare materials
+
 A reactor might deliver lots of energy but have a high risk to malfunction or even explode.
 Another one might deliver less energy but is able to work at reduced levels when damaged without a risk to ever explode. Yet another one might have a more balanced profile but does require rare materials to build.
