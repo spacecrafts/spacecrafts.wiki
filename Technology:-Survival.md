@@ -24,6 +24,15 @@ Disadvantages
 * medium ratio of energy required/damage absorbed
 * medium recharge rate
 
+
+##### 2 Particle Field
+A field of different particles and molecules that confuses sensors and scanners.
+
+Advantages
+* reduces effectiveness of scanners and sensors, thereby damage in general and targeting separate components in particular
+
+Disadvantages
+* no protection against damage
 ##### 3 Antimatter Field
 An absorber field like shield consisting of anti-matter.
 
@@ -34,6 +43,7 @@ Disadvantage
 * high ratio of energy required/damage absorbed
 * low recharge rate
 
+
 ##### 3 Deflector-field 
 A shield quite similar to the absorber field that reflects 25% (or so) of beam damage and sends it back to the beam weapon.
 
@@ -43,7 +53,11 @@ Advantages
 Disadvantages
 * most weapons partially go through the field and cause hull damage
 
+
 ##### 4 Cloaking Field
+A fields that wraps the ship in a small bubble outside of the normal space time continuum.
+To fire the cloaking has to be dropped for a short moment what allows opponents fast reactions.
+Slow weapons like cannons and rockets however become useless as they cannot target fast enough.
 
 Advantages
 * attacks before all other ships with all its weapons
@@ -52,15 +66,6 @@ Advantages
 Disadvantages
 * no protection against damage
 * works only undamaged and supplied with sufficient energy
-
-##### 4 Particle Field
-A field of different particles and molecules that confuses sensors and scanners.
-
-Advantages
-* reduces effectiveness of scanners and sensors, thereby damage in general and targeting separate components in particular
-
-Disadvantages
-* no protection against damage
 
 ##### 4 Field Buffer
 An addition to a shield system. Allows to create a strong impulse wave instead of a steady field that does increase the protection effect by some factor (like times 5 or so) for 1 turn. Afterwards the shields go down to zero and have to rebuild by their usual increments over time (turns).
