@@ -50,6 +50,9 @@ Disadvantage
 * low chance to hit target (unpredictable component hits)
 * target speed has high impact on accuracy 
 
+### Banks
+Weapons can also be combined to banks that work as a whole. As usual the overall damage increases but the risk to malfunction due to damage or energy loss increases as well. Weapon-banks can have any shape as long as slots are connected horizontal or vertical (but not diagonal). 
+
 ### Technologies
 (in bold: level/ring; x- is used for yet unknown names)
 
