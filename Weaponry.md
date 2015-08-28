@@ -50,10 +50,14 @@ Disadvantage
 * target speed has high impact on accuracy 
 
 ### Technologies
+(in bold: level/ring; x- is used for yet unknown names)
 
-In no particular order (yet)
-- laser-beam (energy)
-- matter-catapult (mass)
-- rocket (explosive missile)
-- particle-cannon (mass) a matter cannon that fires like a beam (first, unlimited ammunition, can target components)
-- tractor-beam (energy; largely increases the accuracy and chance to hit)
+* **1** rocket (explosive missile)
+* **2** laser-beam (energy)
+* **2** matter-catapult (mass)
+
+* **3** particle-cannon (mass) a matter cannon that fires like a beam (first, unlimited ammunition, can target components)
+* **4** x-beam (energy) more powerful laser that requires rare materials
+* **4** x-cannon (mass) more powerful cannon that requires rare materials
+* **4** x-missile (missile) more powerful missile that requires rare materials 
+* **5** tractor-beam (energy; largely increases the accuracy and chance to hit)
