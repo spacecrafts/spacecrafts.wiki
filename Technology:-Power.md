@@ -9,6 +9,11 @@ There are different kind of drives used in different modes of operation.
 The maximum speed and distance of a spaceship thereby does not depend on ever renewing technologies but on the size/capacity of the particular kind of drive in use for the kind of movement in question. 
 For example to be faster in battles one has to build a number of impulse drives into a ship such that the ratio the number of slots that are impulse drives compared to the total number of slots is high. Each drive slot has a fixed amount of energy consumption. 
 
-##### Drive-Banks
+###### Drive-Positioning
+Drives have to be placed on the border slots of a module facing an outer edge of a ship.
+Orbital and impulse drives are expected at the end of a ship, the point behind it. Hyper and wrap drives open gates for the ship to run through so they are expected at the front or side of a ship, they point in front of it.
+
+###### Drive-Banks
 Drives have to be placed on the border slots of a module facing an outer edge of a ship. From there they can be stacked vertically or horizontally to form a drive-bank. Banks have a additional bonus to the normal accumulation through the sheer number of drives in the bank. With each drive in a bank the overall  power increases by additional 5% (or so). So a bank with 3 members has +15% to the sum of their power and so forth.
 However a bank also means that only all drives can be used as a whole. Without sufficient energy non of the drives in a bank will work. Therefore it can be an advantage to not build banks or to have several smaller, independent banks.
+
