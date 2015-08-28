@@ -56,7 +56,7 @@ Disadvantage
 * **2** laser-beam (energy)
 * **2** mass-gun (mass)
 
-* **3** particle-cannon (mass) a matter cannon that fires like a beam as particles are the ammunition (first, unlimited ammunition, can target components)
+* **3** particle-cannon (mass+energy) a matter cannon that fires like a beam as particles are the ammunition (first, unlimited ammunition, can target components, requires energy to fire!)
 * **4** x-beam (energy) more powerful laser that requires rare materials
 * **4** x-cannon (mass) more powerful cannon that requires rare materials
 * **4** x-missile (missile) more powerful missile that requires rare materials 
