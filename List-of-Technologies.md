@@ -58,3 +58,6 @@ A (large) dome that ...
 
 ##### flora & fauna research centre
 allows to build farms on planets usually not suitable for it. improves research in general.
+
+##### Academy
+Generates leadership points.
