@@ -8,4 +8,6 @@ List of ideas:
 - leader might want to leave if LPs **increase** is to low (a way to get AIs leaders)
 - not letting a leader leave also reduces the LPs
 - other actions like colonizing planets, winning battles etcetera also generate LPs
+- each player has a "available leaders" view having up to X (about 5) leaders, rate they appear and leave depends on LPs
+- player gets info when new leader has been attracted 
 
