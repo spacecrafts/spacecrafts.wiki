@@ -14,4 +14,7 @@ The defending squads are also placed within the ship.
 If attacker and defender meet each other the squads negate each other (disappear).
 Gates are a special type of corridor on module boundaries that can be used to hold tactical positions.
 A bank becomes inactive as a whole as soon as 50% of its components have been sabotaged or destroyed. 
-This should allow to sabotage almost everything from corridors. However forms can be chosen so  that the border has less cells than the area within. But as soon as all border components have been disabled energy will not get through to the inner components either so that it effectively also deactivates the whole bank. 
+This should allow to sabotage almost everything from corridors. However forms can be chosen so  that the border has less cells than the area within. But as soon as all border components have been disabled energy will not get through to the inner components either so that it effectively also deactivates the whole bank.
+There can be one or two technologies that give advantage to squad fights. 
+But this would require to introduce a more complex logic where each squad has health points.
+After all this might be necessary to allow races/tactics specialised on boarding.
