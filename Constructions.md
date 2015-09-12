@@ -1,5 +1,6 @@
 ### Control
 The size of a bridge controls how large a ship can be build in some way not yet determined.
+It also might have some connection to ship computer(s).
 
 ### Materials
 The choice of module material controls how large a ship can be made (directly or indirectly).
