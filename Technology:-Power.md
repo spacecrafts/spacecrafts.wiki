@@ -15,7 +15,8 @@ For example to be faster in battles one has to build a number of impulse drives 
 
 ###### Drive-Positioning
 Drives have to be placed on the border slots of a module facing an outer edge of a ship.
-Orbital and impulse drives are expected at the end of a ship, the point behind it. Hyper and wrap drives open gates for the ship to run through so they are expected at the front or side of a ship, they point in front of it.
+Impulse drives are expected at the end of a ship, the point backwards. Hyper and wrap drives open gates for the ship to run through so they are expected at the front or side of a ship, they point in front of it or backwards. A ship may not have impulse, hyper and wrap drive components that do not clearly determine a front and a back of the ship.
+Orbital drives however can be placed anywhere. The do not point in a particular direction as they just exist to hold position in space.
 
 ###### Drive-Banks
 Drives have to be placed on the border slots of a module facing an outer edge of a ship. From there they can be stacked vertically or horizontally to form a drive-bank. Banks have a additional bonus to the normal accumulation through the sheer number of drives in the bank. With each drive in a bank the overall  power increases by additional 5% (or so). So a bank with 3 members has +15% to the sum of their power and so forth.
