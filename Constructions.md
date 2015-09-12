@@ -1,0 +1,9 @@
+## Boarding, Sabotage and Demolition
+When boarding a ship each squad is placed in a cell. 
+It can move X cells per turn in corridors and sabotage or destroy one adjacent components per turn.
+Cutting power (sabotage a corridor) takes 3-4 turns.
+The defending squads are also placed within the ship. 
+If attacker and defender meet each other the squads negate each other (disappear).
+Gates are a special type of corridor on module boundaries that can be used to hold tactical positions.
+A bank becomes inactive as a whole as soon as 50% of its components have been sabotaged or destroyed. 
+This should allow to sabotage almost everything from corridors. However forms can be chosen so  that the border has less cells than the area within. But as soon as all border components have been disabled energy will not get through to the inner components either so that it effectively also deactivates the whole bank. 
