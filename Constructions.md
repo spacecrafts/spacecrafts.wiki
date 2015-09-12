@@ -1,4 +1,11 @@
-## Boarding, Sabotage and Demolition
+### Control
+The size of a bridge controls how large a ship can be build in some way not yet determined.
+
+### Materials
+The choice of module material controls how large a ship can be made (directly or indirectly).
+The exact mechanics are not yet determined. 
+
+### Boarding, Sabotage and Demolition
 When boarding a ship each squad is placed in a cell. 
 It can move X cells per turn in corridors and sabotage or destroy one adjacent components per turn.
 Cutting power (sabotage a corridor) takes 3-4 turns.
