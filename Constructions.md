@@ -18,3 +18,5 @@ This should allow to sabotage almost everything from corridors. However forms ca
 There can be one or two technologies that give advantage to squad fights. 
 But this would require to introduce a more complex logic where each squad has health points.
 After all this might be necessary to allow races/tactics specialised on boarding.
+A simpler system with health points is to simply subtract the HP of squats in combat. 
+As a consequence one always dies after 1 turn. Otherwise combats get to lengthy and are not worth it.
