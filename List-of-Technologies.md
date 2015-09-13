@@ -44,10 +44,9 @@ allows to get insights about all kinds of force-fields like shields or tractor-b
 allows to fire weapons in the case of lost control, however targets will be determined automatically by the system. directed fire is not possible.
 
 ##### Repair Drone
-repairs damaged systems during combat
-
-##### Damage Control System
-Repairs all damage automatically after 1 turn.
+Repairs damaged systems during combat. More drones = more damaged repaired/turn.
+Also fully repairs one component/turn when not in battle starting with the most damaged one or
+most critical one (energy, drive).
 
 ### Population
 ##### Biospheres
