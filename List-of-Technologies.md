@@ -20,7 +20,8 @@ Required to travel between galaxies
 ##### jamming transmitter
 Transmits "noise" that disallows entering hyper or wrap space as no proper measurements of jump conditions are possible. 
 
-
+Usually a jammer is just added once to a ship, except for redundancy in case of damage or sabotage.
+But a jammer requires much energy when used. 
 
 ### Survival
 
