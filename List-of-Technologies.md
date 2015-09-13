@@ -41,7 +41,9 @@ allows to get insights about all kinds of force-fields like shields or tractor-b
 
 ### Automation
 ##### Off-line Targeting System
-allows to fire weapons in the case of lost control, however targets will be determined automatically by the system. directed fire is not possible.
+Allows to fire weapons in the case of lost control (energy). 
+However, targets will be determined automatically by the system. Directed fire is not possible.
+The more target computers the more accurate the system. But one should already be quite useful.
 
 ##### Repair Drone
 Repairs damaged systems during combat. More drones = more damaged repaired/turn.
@@ -53,7 +55,7 @@ most critical one (energy, drive).
 food and living for 1 unit of population (per slot) possible to use anywhere and everywhere
 
 ##### Habitat Dome
-A (large) dome that ...
+A (large) dome that contains a micro climate where food can be produced using farms. This is somewhat of a "space-farm" that can be build in space stations and ships as a replacement for farms. It is more expensive and requires energy - similar in the benefits.
 
 ##### flora & fauna research centre
 allows to build farms on planets usually not suitable for it. improves research in general.
