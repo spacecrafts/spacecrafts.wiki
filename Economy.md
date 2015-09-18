@@ -30,6 +30,8 @@ More yards can be build to increase the basic construction points provided by ea
 - Academy: Wisdom 3 (0)
 - Yard: Structure 3+5 (0, with "automatic assembly" technology all yards get another bonus of 10 even without a worker)
 
+There should also be technologies to increase mine, academy and lab similar to the "automatic assembly".
+Thereby a player can generate higher increases in the mid and late game by researching this techs but does not have to build more "special" buildings (what becomes boring after the 2nd one).
 
 The are in points. Value in round brackets is the gain without a worker.
 - A food point feeds one population unit per turn
