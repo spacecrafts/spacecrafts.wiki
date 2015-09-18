@@ -1,4 +1,4 @@
-### Managing Colonies, Stations and Spaceships
+### Colonies, Stations and Spaceships
 
 5 professions:
 - C worker (construction)
@@ -37,3 +37,6 @@ The are in points. Value in round brackets is the gain without a worker.
 - A food point feeds one population unit per turn
 
 The sum of points can be multiplied by a factor resulting from benefits e.g. provided by leader. 
+
+### HUD (head-up-display)
+On top of most screen the HUD will show the population increase, the total structure build, the total knowledge gained and remaining for next tech, the total wisdom gained and the level of wisdom of the player as well as the total rare materials collected and their total gain per turn.
