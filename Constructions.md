@@ -1,3 +1,13 @@
+Components are pointed like pixels in an pixel editor.
+
+1. Player chooses brush (clear, biosphere, farm...)
+2. Player paints slots with the current brush component
+   (painting same component that already is set clears for easier usage)
+
+Painting module area/shape is just another brush. So is painting a whole structure from a blueprint (nothing more than a composition of components pasted or painted)
+
+
+## Draft
 ### Control
 The size of a bridge controls how large a ship can be build in some way not yet determined.
 It also might have some connection to ship computer(s).
