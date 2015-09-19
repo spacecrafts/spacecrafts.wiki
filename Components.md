@@ -18,12 +18,12 @@ _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdo
 |-------------|---|---|---|:--------:|:--------:|:--------:|:--------:|:--------:|---|---|
 | Yard        | 5 | 3 | 0 |5/5 _10/10_|         |          |          |          |   | - |
 | Yard Worker | 0 | 1 | 1 | 3/0 _5/0_|          |          |          |          |   | - |
-| Biosphere   | 2 | 2 | 1 |          | 2/1 _2/2_|          |          |          | 2 | 5%|
+| Biosphere   | 2 | 2 | 1 |          | 2/1 _2/2_|          |          |          | 2 | 3%|
 | Farm        | 2 | 0 | 1 |          | 4/0 _4/2_|          |          |          |   | - |
-| Dome        | 5 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 |10%|
-| Mine        | 3 | 3 | 1 |          |          | 3/0 _5/0_|          |          |   |20%|
-| Lab         | 3 | 3 | 1 |          |          |          | 3/0 _5/0_|          |   | 5%|
-| Academy     | 3 | 2 | 1 |          |          |          |          | 3/0 _5/0_|   | 5%|
+| Dome        | 5 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 | 5%|
+| Mine        | 3 | 3 | 1 |          |          | 3/0 _5/0_|          |          |   | 8%|
+| Lab         | 3 | 3 | 1 |          |          |          | 3/0 _5/0_|          |   | 3%|
+| Academy     | 3 | 2 | 1 |          |          |          |          | 3/0 _5/0_|   | 3%|
 
 (figures: with-worker/without _automated-with-worker/without_)
 
@@ -48,7 +48,7 @@ Once discovered all components (newly build as well as existing) count as automa
 ###### Linkage
 When components of the same type are build next to each other they are linked together and provide a more efficient larger whole. The linkage are percent points gained for each component in a whole.
 The output of a whole is increased by the total percent points of whole. Fractions are floored.
-For example 2 dome components provide 2x3=6 food + 2x10%=20%*6=1,2 bonus food - gives a total of 6+1=7.
+For example 2 dome components provide 4x3=12 food + 4x5%=20%*12=2,4 bonus food - gives a total of 12+2=14.
 
 ###### Energy
 As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
