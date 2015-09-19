@@ -48,7 +48,9 @@ Once discovered all components (newly build as well as existing) count as automa
 ###### Linkage
 When components of the same type are build next to each other they are linked together and provide a more efficient larger whole. The linkage are percent points gained for each component in a whole.
 The output of a whole is increased by the total percent points of whole. Fractions are floored.
-For example 2 dome components provide 4x3=12 food + 4x5%=20%*12=2,4 bonus food - gives a total of 12+2=14.
+For example 2 dome components provide 
+
+    4x3 + 4x3%x(4x3) = 12 + (12%*12) = 12 + 1,44 => 12 + 1 = 13
 
 ###### Energy
 As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
