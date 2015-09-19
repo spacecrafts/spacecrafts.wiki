@@ -1,3 +1,15 @@
+## Characterisation
+Basis (for all players) is a planet with
+* 3 Population units
+* 2 Biospheres
+* 1 Construction Yard
+
+Choices
+* one intuitive technology branch (starting position for technology)
+* one other level 1 technology
+* 3 components possible with the technology chosen
+* X points worth of race properties
+
 ## Abilities
 Abilities are properties that arise from the characteristics of a player's race.
 
@@ -9,9 +21,8 @@ One out of
 - collective
 - imperium/kingdom
 
-## Initial Conditions
-* A player also chooses 1-3 extra components that he has from the start. 
-  This way a player can customise the direction by e.g. choosing extra labs or yards or farms.
-* a trait that each population unit provides +1 knowledge/turn (scientific communities).
-* a trait that even unstaffed labs provide +1 knowledge/turn
-* a trait that even unstaffed academies provide +1 wisdom/turn
+| Name       | Points | Description |
+|------------|--------|-------------|
+| Creative   |        | each population unit provides +1 knowledge/turn |
+| ?          |        | unstaffed labs provide +1 knowledge/turn |
+| ?          |        | unstaffed academies provide +1 wisdom/turn |
