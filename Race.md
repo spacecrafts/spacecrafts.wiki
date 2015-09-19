@@ -28,3 +28,4 @@ One out of
 | Creative   |        | each population unit provides +1 knowledge/turn |
 | ?          |        | unstaffed labs provide +1 knowledge/turn |
 | ?          |        | unstaffed academies provide +1 wisdom/turn |
+| ?          |        | reduced costs for discovery of rare materials |
