@@ -1,16 +1,16 @@
-Requires:
-* **C** Costs (Structure)
-* **E** Energy
+## Economic Components
 
-Provides:
+Require:
+* **C** Costs (Structure) (once)
+* **E** Energy (per turn)
+
+Provide (per turn):
 * **S** Structure
 * **F** Food
 * **RM** Rare Materials
 * **K** Knowledge
 * **W** Wisdom
 * **H** Housing
-
-Figures: with-worker/without _automated-with-worker/without_
 
 | Name        | C | E | S        | F        | RM       | K        | W        | H |
 |-------------|---|---|----------|----------|----------|----------|----------|---|
@@ -21,3 +21,5 @@ Figures: with-worker/without _automated-with-worker/without_
 | Mine        | 3 | 3 |          |          | 3/0 _5/0_|          |          |   |
 | Lab         | 3 | 3 |          |          |          | 3/0 _5/0_|          |   |
 | Academy     | 3 | 2 |          |          |          |          | 3/0 _5/0_|   |
+
+Figures: with-worker/without _automated-with-worker/without_
