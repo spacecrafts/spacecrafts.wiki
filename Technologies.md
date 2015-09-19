@@ -44,4 +44,7 @@ Technologies that attract leaders or improve research itself are scattered among
 
 ###### Base Costs
 The base costs increase with the number of technologies already researched.
-The first technology has a cost of 25. So a player with one lab usually needs 25/2 = 13 turns to reach the first technology. Than the cost double. In order to maintain about 10 turn/technology a player needs to double the number of labs every 10 turns. This is quite possible even with a single planet up to the point where the planet does not provide more space to expand.
+
+    15n + 5n^2 - 1/36n^3
+
+This formula is designed particularly for 120 technologies. It 
