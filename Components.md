@@ -50,7 +50,10 @@ When components of the same type are build next to each other they are linked to
 The output of a whole is increased by the total percent points of whole. Fractions are floored.
 For example 2 dome components provide 
 
-    4x3 + 4x3%x(4x3) = 12 + (12%*12) = 12 + 1,44 => 12 + 1 = 13
+    food:    4x3 + 4x3%x(4x3) = 12 + (12%*12) = 12 + 1,44 => 12 + 1 = 13
+    housing: 2x2 + 2x3%x(2x2) = 4 + (4%*4) = 4 + 0,16 => 4 + 0 = 4
+
+Using linkage all of the maximal 1024 components can be staffed using about 10% for domes/biospheres.
 
 ###### Energy
 As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
