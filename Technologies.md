@@ -1,9 +1,10 @@
+## "Tech-Tree"
 Technologies are organised in a web.
-This is a circle with 5 rings (levels) and 8 sections. Think of a spider-web.
+This is a circle with 5 rings (levels) and 8 sections or branches. Think of a spider-web.
 A cell (a section within a ring) contains 1 technology on level 1, 2 on 2 and so forth.
 So each section covers 15 technologies (1+2+3+4+5=15). All in all there are 120 techs (8*15=120).
 The player starts by choosing one of the technologies in the innermost ring. 
-The section the players chooses first becomes the players characteristic section.
+The section the players chooses first becomes the players characteristic branch.
 
 The inner ring contain the most fundamental technologies (wide scope), the outer ring contains the most specialised technologies (narrow scope). No technology should however be considered especially advanced or especially basic. 
 What technology is superior mostly depends on the strategy of the player and how well it fits into the sum of choices made over time. The whole is not the sum of its parts but the product of their interaction!
@@ -18,14 +19,14 @@ In general the cost to research a certain technology does not arise from the par
 * **1x** for technologies in cell in the player's characteristic sector
 * **2x** for technologies adjacent to any previously researched cell (and not in the player's sector)
 
-This creates a tension. Staying in a cell speeds up research but at the same time the player becomes a specialist in only that particular area what might expose overall weaknesses. Moving on a continuing path through the web also speeds up research compared to jumping around continuing at different ends. The choice of path becomes strategic both with respect to the costs and the tactics. Players can specialise a field or strive for balanced generalist profile. The player's field/section of choice gives the player the possibility to jump with the path without paying 2x penalty factor when continuing with technologies in that section. Thereby the initial choice can be made to support path sequences starting from a particular section. 
+This creates a tension. Staying in a cell speeds up research but at the same time the player becomes a specialist in only that particular area what might expose overall weaknesses. Moving on a continuing path through the web also speeds up research compared to jumping around continuing at different ends. The choice of path becomes strategic both with respect to the costs and the tactics. Players can specialise a field or strive for balanced generalist profile. The player's branch of choice gives the player the possibility to jump with the path without paying 2x penalty factor when continuing with technologies in that branch. Thereby the initial choice can be made to support path sequences starting from a particular branch. 
 
 This mechanics reflect two principles:
 
 1. The more related a problem is to the area just completed the easier it is to understand
 2. The world gets more complex with the number of technologies. With every technology added it gets harder to add yet another one into a coherent whole.
 
-The 8 sections or fields are (in clockwise order)
+The 8 branches are (in clockwise order)
 
 * **Mining & Trading** (rare materials detection, mining and storage; trading)
 * **Power** (energy, drives, ...blur and cover fields?)
@@ -37,6 +38,10 @@ The 8 sections or fields are (in clockwise order)
 * **Military** (beams, mass-catapults, rockets)
 
 
-Their order is of importance as it influences what sections are related to each other and thereby easier to integrate into a strategy.
+Their order is of importance as it influences what branches are related to each other and thereby easier to integrate into a strategy.
 
-Technologies that attract leaders or improve research itself are scattered among all sections in a way so that they are not adjacent.
+Technologies that attract leaders or improve research itself are scattered among all branches in a way so that they are not adjacent.
+
+###### Base Costs
+The base costs increase with the number of technologies already researched.
+The first technology has a cost of 25. So a player with one lab usually needs 25/3 = 9 turns to reach the first technology. Than the cost double. In order to maintain about 10 turn/technology a player needs to double the number of labs every 10 turns. This is quite possible even with a single planet up to the point where the planet does not provide more space to expand.
