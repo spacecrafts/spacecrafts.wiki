@@ -10,20 +10,20 @@ Wisdom attracts great leaders. The wisdom a player accumulates symbolises his ab
 
 ## Economic Components
 
-_Require:_ **C**osts (Structure), **E**nergy, **L**inkage**, **P**opulation
+_Require:_ **C**osts (Structure), **E**nergy, **L**inkage, **P**opulation
 
 _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdom, **H**ousing
 
 | Name        | C | E | L | P | S        | F        | R        | K        | W        | H |
 |-------------|---|---|---|---|:--------:|:--------:|:--------:|:--------:|:--------:|---|
-| Yard        | 5 | 3 | 1%| 0 |5/5 _10/10_|         |          |          |          |   |
-| Yard Worker | 0 | 1 | 0%| 1 | 3/0 _5/0_|          |          |          |          |   |
-| Biosphere   | 2 | 2 | 2%| 1 |          | 2/1 _2/2_|          |          |          | 2 |
+| Yard        | 5 | 3 | - | 0 |5/5 _10/10_|         |          |          |          |   |
+| Yard Worker | 0 | 1 | - | 1 | 3/0 _5/0_|          |          |          |          |   |
+| Biosphere   | 2 | 2 |10%| 1 |          | 2/1 _2/2_|          |          |          | 2 |
 | Farm        | 2 | 0 | - | 1 |          | 4/0 _4/2_|          |          |          |   |
-| Dome        | 5 | 3 | 5%| 1 |          | 3/1 _4/2_|          |          |          | 2 |
-| Mine        | 3 | 3 | 3%| 1 |          |          | 3/0 _5/0_|          |          |   |
-| Lab         | 3 | 3 | 3%| 1 |          |          |          | 3/0 _5/0_|          |   |
-| Academy     | 3 | 2 | 3%| 1 |          |          |          |          | 3/0 _5/0_|   |
+| Dome        | 5 | 3 |20%| 1 |          | 3/1 _4/2_|          |          |          | 2 |
+| Mine        | 3 | 3 |20%| 1 |          |          | 3/0 _5/0_|          |          |   |
+| Lab         | 3 | 3 |10%| 1 |          |          |          | 3/0 _5/0_|          |   |
+| Academy     | 3 | 2 |10%| 1 |          |          |          |          | 3/0 _5/0_|   |
 
 (figures: with-worker/without _automated-with-worker/without_)
 
