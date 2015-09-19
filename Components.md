@@ -16,7 +16,12 @@ _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdo
 
 (figures: with-worker/without _automated-with-worker/without_)
 
+###### Staff
 Each component can be staffed with one worker. Their output usually increases when they are stuffed.
 Yards work a bit differently. The yard itself provides a fix amount. Every yard worker adds to it. 
 But many workers can work at one yard. This is not the case for the other components.
 Building many yards, however, is useful to increase the fix output.
+
+###### Automation
+For each resource there is a technology that allows to automate the work to some degree.
+Once discovered all components (newly build as well as existing) count as automated and provide the higher output figures.
