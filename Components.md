@@ -18,7 +18,7 @@ _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdo
 
 (figures: with-worker/without _automated-with-worker/without_)
 
-_*_ each allows one farm on planets usually not suitable for farms
+_*_ = each allows one farm on planets usually not suitable for farms
 
 ###### Staff
 Each component can be staffed with one worker. Their output usually increases when they are stuffed.
