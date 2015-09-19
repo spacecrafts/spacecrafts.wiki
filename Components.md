@@ -1,3 +1,13 @@
+## Resources
+###### Knowledge
+Used to research technologies and discover rare materials.
+With each technology discovered it gets harder to discover the next.
+Similar with each rare material discovered it gets harder to discover the next.
+Harder means it will require more knowledge (points).
+
+###### Wisdom
+Wisdom attracts great leaders. The wisdom a player accumulates symbolises his ability to see beyond the edge of his current understanding. Therefore, when employing a leader the wisdom reduces as the basis has changed to a higher level. Leaders themselves and the interaction with leaders has influence on the wisdom level of a player. Besides the benefits leaders provide wisdom also has positive influence on the players diplomatic reputation. 
+
 ## Economic Components
 
 _Require:_ **C**osts (Structure), **E**nergy, **P**opulation
