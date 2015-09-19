@@ -10,20 +10,20 @@ Wisdom attracts great leaders. The wisdom a player accumulates symbolises his ab
 
 ## Economic Components
 
-_Require:_ **C**osts (Structure), **E**nergy, **L**inkage, **P**opulation
+_Require:_ **C**osts (Structure), **E**nergy, **P**opulation
 
-_Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdom, **H**ousing
+_Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdom, **H**ousing, **L**inkage
 
-| Name        | C | E | L | P | S        | F        | R        | K        | W        | H |
-|-------------|---|---|---|---|:--------:|:--------:|:--------:|:--------:|:--------:|---|
-| Yard        | 5 | 3 | - | 0 |5/5 _10/10_|         |          |          |          |   |
-| Yard Worker | 0 | 1 | - | 1 | 3/0 _5/0_|          |          |          |          |   |
-| Biosphere   | 2 | 2 |10%| 1 |          | 2/1 _2/2_|          |          |          | 2 |
-| Farm        | 2 | 0 | - | 1 |          | 4/0 _4/2_|          |          |          |   |
-| Dome        | 5 | 3 |20%| 1 |          | 3/1 _4/2_|          |          |          | 2 |
-| Mine        | 3 | 3 |20%| 1 |          |          | 3/0 _5/0_|          |          |   |
-| Lab         | 3 | 3 |10%| 1 |          |          |          | 3/0 _5/0_|          |   |
-| Academy     | 3 | 2 |10%| 1 |          |          |          |          | 3/0 _5/0_|   |
+| Name        | C | E | P | S        | F        | R        | K        | W        | H | L |
+|-------------|---|---|---|:--------:|:--------:|:--------:|:--------:|:--------:|---|-_-|
+| Yard        | 5 | 3 | 0 |5/5 _10/10_|         |          |          |          |   | - |
+| Yard Worker | 0 | 1 | 1 | 3/0 _5/0_|          |          |          |          |   | - |
+| Biosphere   | 2 | 2 | 1 |          | 2/1 _2/2_|          |          |          | 2 |10%|
+| Farm        | 2 | 0 | 1 |          | 4/0 _4/2_|          |          |          |   | - |
+| Dome        | 5 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 |20%|
+| Mine        | 3 | 3 | 1 |          |          | 3/0 _5/0_|          |          |   |20%|
+| Lab         | 3 | 3 | 1 |          |          |          | 3/0 _5/0_|          |   |10%|
+| Academy     | 3 | 2 | 1 |          |          |          |          | 3/0 _5/0_|   |10%|
 
 (figures: with-worker/without _automated-with-worker/without_)
 
@@ -48,6 +48,7 @@ Once discovered all components (newly build as well as existing) count as automa
 ###### Linkage
 When components of the same type are build next to each other they are linked together and provide a more efficient larger whole. The linkage are percent points gained for each component in a whole.
 The output of a whole is increased by the total percent points of whole.
+For example 5 dome components provide 5x3=15 food + 5x20%=100%=15 bonus food.
 
 ###### Energy
 As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
