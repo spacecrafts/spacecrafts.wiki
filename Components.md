@@ -54,6 +54,7 @@ For example 2 dome components provide
     housing: 2x2 + 2x3%x(2x2) = 4 + (4%*4) = 4 + 0,16 => 4 + 0 = 4
 
 Using linkage all of the maximal 1024 components can be staffed using about 10% for domes/biospheres.
+Without utilising linkage this would obviously require exactly 50% of the space as each provides housing for 2 population units.
 
 ###### Energy
 As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
