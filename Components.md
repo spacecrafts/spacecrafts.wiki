@@ -13,7 +13,7 @@ _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdo
 | Dome        | 3 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 |      
 | Mine        | 3 | 3 | 1 |          |          | 3/0 _5/0_|          |          |   |
 | Lab         | 3 | 3 | 1 |          |          |          | 3/0 _5/0_|          |   |
-| Habitat Lab | 3 | 3 | 1 |          | *        |          | 2/0 _3/0_|          |   | 
+| Habitat RC  | 3 | 3 | 1 |          | *        |          | 2/0 _3/0_|          |   | 
 | Academy     | 3 | 2 | 1 |          |          |          |          | 3/0 _5/0_|   |
 
 (figures: with-worker/without _automated-with-worker/without_)
