@@ -29,3 +29,6 @@ One unit of population is used to work in a certain profession.
 ###### Automation
 For each resource there is a technology that allows to automate the work to some degree.
 Once discovered all components (newly build as well as existing) count as automated and provide the higher output figures.
+
+###### Energy
+As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
