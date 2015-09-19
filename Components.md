@@ -13,12 +13,9 @@ _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdo
 | Dome        | 5 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 |      
 | Mine        | 3 | 3 | 1 |          |          | 3/0 _5/0_|          |          |   |
 | Lab         | 3 | 3 | 1 |          |          |          | 3/0 _5/0_|          |   |
-| Habitat RC  | 3 | 3 | 1 |          | *        |          | 2/0 _3/0_|          |   | 
 | Academy     | 3 | 2 | 1 |          |          |          |          | 3/0 _5/0_|   |
 
 (figures: with-worker/without _automated-with-worker/without_)
-
-_*_ = each allows one farm on planets usually not suitable for farms
 
 ###### Staff
 Each component can be staffed with one worker. Their output usually increases when they are stuffed.
@@ -29,6 +26,10 @@ Building many yards, however, is useful to increase the fix output.
 ###### Housing
 For each population unit one housing unit is required. 
 One unit of population is used to work in a certain profession.
+
+###### Farming
+Farms can only be build on planets suitable for the race.
+Technology might make farming possible on some more planets.
 
 ###### Automation
 For each resource there is a technology that allows to automate the work to some degree.
