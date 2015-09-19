@@ -13,3 +13,5 @@ One out of
 * A player also chooses 1-3 extra components that he has from the start. 
   This way a player can customise the direction by e.g. choosing extra labs or yards or farms.
 * a trait might give +1 Knowledge for each population unit (scientific communities).
+* a trait that even unstaffed labs provide +1 knowledge/turn
+* a trait that even unstaffed academies provide +1 wisdom/turn
