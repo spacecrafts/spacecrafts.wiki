@@ -13,7 +13,7 @@ Provide (per turn):
 * **H** Housing
 
 | Name        | C | E | S        | F        | RM       | K        | W        | H |
-|-------------|---|---|----------|----------|----------|----------|----------|---|
+|-------------|---|---|:--------:|:--------:|:--------:|:--------:|:--------:|---|
 | Yard        | 5 | 3 | 5/5 _10/10_|        |          |          |          |   |
 | Yard Worker | 0 | 0 | 3/0 _5/0_|          |          |          |          |   |
 | Biosphere   | 2 | 2 |          | 2/1 _2/2_|          |          |          | 2 |
@@ -23,3 +23,7 @@ Provide (per turn):
 | Academy     | 3 | 2 |          |          |          |          | 3/0 _5/0_|   |
 
 Figures: with-worker/without _automated-with-worker/without_
+
+Each component can be staffed with one worker. Their output usually increases when they are stuffed.
+Yards work a bit differently. The yard itself provides a fix amount. Every yard worker adds to it. 
+Many workers can work at one yard. 
