@@ -7,8 +7,8 @@ The basis (for all players) is a planet with:
 * 1 Construction Yard
 
 In addition the player makes the following choices:
-* one intuitive technology branch (starting position for technology)
-* one other level 1 technology
+* characteristic technology branch (also starting position for technology)
+* 1 level 1 technology
 * 3 components possible with the technology chosen
 * X points worth of race properties
 
