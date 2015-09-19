@@ -1,10 +1,12 @@
 ## Characterisation
-Basis (for all players) is a planet with
+At the start of a game each player characterises the race played by making a couple of choices about their properties.
+
+The basis (for all players) is a planet with:
 * 3 Population units
 * 2 Biospheres
 * 1 Construction Yard
 
-Choices
+In addition the player makes the following choices:
 * one intuitive technology branch (starting position for technology)
 * one other level 1 technology
 * 3 components possible with the technology chosen
