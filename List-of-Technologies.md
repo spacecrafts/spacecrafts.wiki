@@ -1,21 +1,15 @@
-### Power
-##### Nuclear Reactor
 
-##### Fusion Reactor
-
-##### X-Reactor
-
-##### Orbital Drive
-Allows to lift from surface and stay in orbit
-
-##### Impulse Drive
-Required to maneuver in battles. 
-
-##### Hyper Drive
-Required to travel between stars
-
-##### Wrap Drive
-Required to travel between galaxies
+| Name             | Branch    | L | C | E | Description |
+|------------------|-----------|---|---|---|-------------|
+| Reactor 1        | Power     | 0 |   |   |             |
+| Impulse Drive    | Power     | 1 |   |   | maneuver in battles |
+| Hyper Drive      | Power     | 2 |   |   | travel between stars |
+| Reactor 2        | Power     | 2 |   |   |             |
+| Orbital Drive    | Power     | 3 |   |   | lift from surface, stay in orbit |
+| Reactor 3        | Power     | 3 |   |   |             |
+| Wrap Drive       | Power     | 4 |   |   | travel between galaxies |
+| Repair Drone     | Automation| 3 |   |   | Repairs damaged systems during combat. More drones = more damaged repaired/turn. Also fully repairs one component/turn when not in battle starting with the most damaged one or most critical one (energy, drive).
+| Targeting System | Automation| 4 |   |   | Allows to fire weapons in the case of lost control (energy). However, targets will be determined automatically by the system. Directed fire is not possible. The more target computers the more accurate the system. But one should already be quite useful.
 
 ##### jamming transmitter
 Transmits "noise" that disallows entering hyper or wrap space as no proper measurements of jump conditions are possible. 
@@ -40,16 +34,7 @@ allows to get insights about all kinds of force-fields like shields or tractor-b
 
 
 
-### Automation
-##### Off-line Targeting System
-Allows to fire weapons in the case of lost control (energy). 
-However, targets will be determined automatically by the system. Directed fire is not possible.
-The more target computers the more accurate the system. But one should already be quite useful.
 
-##### Repair Drone
-Repairs damaged systems during combat. More drones = more damaged repaired/turn.
-Also fully repairs one component/turn when not in battle starting with the most damaged one or
-most critical one (energy, drive).
 
 ### Population
 ##### Biospheres
