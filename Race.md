@@ -27,10 +27,21 @@ One out of
 - imperium/kingdom (lower limit for allies; ...)
 
 ###### Organism
-- cellular (biological; green and water planets allow farming)
-- metallic (robotic; do not need food, use structure to grow)
+The usual race is biological. Other are clearly more specialised and most likely weaker or harder to play.
+
+- cellular (biological)
+ - green and water planets allow farming
+- metallic (robotic)
+ - use energy as "food", 
+ - charger as housing
+ - structure to grow
+ - stronger troops
 - cyborg (biological + robotic; cannot use farms) 
-- mineral (rocky planets allow farming; don't build but "grow" space-crafts;)
+ - slightly stronger troops
+- mineral
+ - rocky planets allow farming
+ - do not need energy corridors (hence cannot be entered but also cannot enter themselves)
+ - don't build but "grow" space-crafts
 
 | Name       | Points | Description |
 |------------|--------|-------------|
