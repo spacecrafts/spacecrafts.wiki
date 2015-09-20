@@ -18,24 +18,25 @@ In addition the player makes the following choices:
 ## Abilities
 Abilities are properties that arise from the characteristics of a player's race.
 
-###### Form of Organization
+###### Organisation
 One out of
 - tribes (diplomatic reputation never gets negative; higher limit for allies)
 - clans
 - federation
 - collective
-- imperium/kingdom (lower limit for allies; ...)
-
+- empire/kingdom (lower limit for allies; ...)
 
 ###### Culture
 One of
 - belligerent
 - pacific
 - virtuous
+- curious
 - diverse
 
 ###### Organism
-The usual race is biological. Other are clearly more specialised and most likely weaker or harder to play.
+The usual race is biological. 
+Other are clearly more specialised and most likely weaker or harder to play.
 
 - cellular (biological)
  - green and water planets allow farming
@@ -58,6 +59,8 @@ The usual race is biological. Other are clearly more specialised and most likely
  - more dependent on rare materials
  - better in finding rare materials
  - must chose "collective" organisation form
+
+Maybe there will be a point system or just choosing one option for a couple of things like those listed above.
 
 | Name       | Points | Description |
 |------------|--------|-------------|
