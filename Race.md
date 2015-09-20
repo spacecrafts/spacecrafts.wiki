@@ -5,6 +5,9 @@ The basis (for all players) is a planet with:
 * 3 Population units
 * 2 Biospheres
 * 1 Construction Yard
+* 1 Reactor
+
+That means the player knows about 3 technologies: biosphere, construction yard, reactor.
 
 In addition the player makes the following choices:
 * characteristic technology branch (also starting position for technology)
