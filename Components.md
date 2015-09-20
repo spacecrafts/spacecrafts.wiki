@@ -33,6 +33,7 @@ _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdo
 | Regen-bay*  | 2 | 3 | 0 |          |          |          |          |          | 2 | 1%|
 
 (figures: with-worker/without _automated-with-worker/without_)
+
 _*_ = robotic races use these instead of biospheres, farms and domes
 
 ###### Staff
