@@ -26,6 +26,14 @@ One out of
 - collective
 - imperium/kingdom (lower limit for allies; ...)
 
+
+###### Culture
+One of
+- belligerent
+- pacific
+- virtuous
+- diverse
+
 ###### Organism
 The usual race is biological. Other are clearly more specialised and most likely weaker or harder to play.
 
