@@ -36,7 +36,8 @@ The usual race is biological. Other are clearly more specialised and most likely
  - charger as housing
  - structure to grow
  - stronger troops
-- cyborg (biological + robotic; cannot use farms) 
+- cyborg (biological + robotic) 
+ - cannot use farms
  - slightly stronger troops
 - mineral
  - rocky planets allow farming
