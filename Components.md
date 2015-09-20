@@ -1,4 +1,10 @@
 ## Resources
+###### Food
+Biospheres, Farms and Domes produce food. Each population unit requires one unit of food to maintain. 
+The overflow is accumulated. Every 10 (or 15 for slower game) food units of overflow the population grows by one unit. Similarly it shrinks by one unit if -10 (or -15) underflow has been accumulated.
+
+The required overflow for growth has to be linear as population ranges from 1 to about 1000 at the maximum. Any non linear requirement would quickly exceed sensible numbers. Also it is naturally the other way around: the more people there are the easier it is to grow as long as there are equally amounts of food for each of them.
+
 ###### Knowledge
 Used to research technologies and discover rare materials.
 With each technology discovered it gets harder to discover the next.
