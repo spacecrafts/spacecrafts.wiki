@@ -45,6 +45,14 @@ Technologies that attract leaders or improve research itself are scattered among
 ###### Base Costs
 The base costs increase with the number of technologies already researched.
 
-    15n + 5n^2 - 1/36n^3
+    20n + (n/2)*(n/2) + (n/3)*(n/3)*(n/3)
 
-This formula is designed particularly for 120 technologies. It 
+This formula is designed particularly for 120 technologies.
+It is a moderate exponential growth with a smooth, almost linear start.
+The first technology costs 20, the 120th costs 70000.
+70000 might appear extreme but is even doable with a single planet. 
+One has to remember that large planets have a surface of 600-700 slots. 
+A player can supply 300-400 labs on such a planet producing 5 knowledge each per turn.
+Through linkage this gets an increase by about a factor of 10. 400x5x10 = 20000/turn.
+So a focused planet can make even the last technology within about 4 turns.
+ 
