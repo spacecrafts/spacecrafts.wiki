@@ -20,11 +20,17 @@ Abilities are properties that arise from the characteristics of a player's race.
 
 ###### Form of Organization
 One out of
-- tribes
+- tribes (diplomatic reputation never gets negative; higher limit for allies)
 - clans
 - federation
 - collective
-- imperium/kingdom
+- imperium/kingdom (lower limit for allies; ...)
+
+###### Organism
+- cellular (biological; green and water planets allow farming)
+- metallic (robotic; do not need food, use structure to grow)
+- cyborg (biological + robotic; cannot use farms) 
+- mineral (rocky planets allow farming; don't build but "grow" space-crafts;)
 
 | Name       | Points | Description |
 |------------|--------|-------------|
@@ -32,3 +38,4 @@ One out of
 | ?          |        | unstaffed labs provide +1 knowledge/turn |
 | ?          |        | unstaffed academies provide +1 wisdom/turn |
 | ?          |        | reduced costs for discovery of rare materials |
+| ?          |        | always pays 1x tech costs - can "jump" but also has no 1/2 benefit |
