@@ -31,6 +31,7 @@ The usual race is biological. Other are clearly more specialised and most likely
 
 - cellular (biological)
  - green and water planets allow farming
+ - most flexible trait composition
 - metallic (robotic)
  - use energy as "food" => each population unit requires 1 energy (worker without energy simply do not work)
  - regen-bay as housing
