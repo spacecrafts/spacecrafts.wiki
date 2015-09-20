@@ -32,17 +32,23 @@ The usual race is biological. Other are clearly more specialised and most likely
 - cellular (biological)
  - green and water planets allow farming
 - metallic (robotic)
- - use energy as "food", 
- - charger as housing
- - structure to grow
+ - use energy as "food" => each population unit requires 1 energy (worker without energy simply do not work)
+ - regen-bay as housing
+ - population growth is a component build
  - stronger troops
+ - cannot be "creative"
 - cyborg (biological + robotic) 
  - cannot use farms
+ - must chose automation as characteristic technology branch 
  - slightly stronger troops
 - mineral
- - rocky planets allow farming
+ - only rocky/mineral-bearing planets allow "farming"
  - do not need energy corridors (hence cannot be entered but also cannot enter themselves)
- - don't build but "grow" space-crafts
+ - don't build but "grow" space-crafts, no "automation" possible
+ - do not need housing
+ - more dependent on rare materials
+ - better in finding rare materials
+ - must chose "collective" organisation form
 
 | Name       | Points | Description |
 |------------|--------|-------------|
