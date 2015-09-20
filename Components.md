@@ -30,6 +30,7 @@ _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdo
 | Mine        | 3 | 3 | 1 |          |          | 3/0 _5/0_|          |          |   | 8%|
 | Lab         | 3 | 3 | 1 |          |          |          | 2/0 _4/0_|          |   | 3%|
 | Academy     | 3 | 2 | 1 |          |          |          |          | 2/0 _4/0_|   | 3%|
+| Regen-bay   | 2 | 3 | 0 |          |          |          |          |          | 2 | 1%|
 
 (figures: with-worker/without _automated-with-worker/without_)
 
