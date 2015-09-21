@@ -29,3 +29,19 @@ Creates a table with 3 columns: 100px, rest of the available width and half of t
     	row 2 1		row 2 2
     	with _more_ 	also here
     	lines		{:D}
+
+Horizontal alignment is given in the options as well:
+
+* left: `!# <50% <50%` (also the default)
+* right: `!# 50%> 50%>`
+* centre: `!# <50%> <50%>
+
+Different columns can of course have different alignments.
+
+Columns can also get vertical divider lines via options:
+
+    !# | 50%> | 50% |
+
+This renders a table with two columns, first right aligned, second left aligned with vertical lines left to the first, right to the second and between them. To get stronger dividers use more `|`s:
+
+    !# | 50%> || 50% |
