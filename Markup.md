@@ -13,8 +13,9 @@ The markup has three concepts:
 
 ### Table `!#`
 
-    !# [width1 width2 ...]
+    !# [options]
 
+###### Column Width
 Width is given in pixel if no unit is specified or `%`. `*` stands for the _rest_.
 
     !# 100 * 50%
@@ -30,6 +31,7 @@ Creates a table with 3 columns: 100px, rest of the available width and half of t
     	with _more_ 	also here
     	lines		{:D}
 
+###### Horizontal Alignment
 Horizontal alignment is given in the options as well:
 
 * left: `!# <50% <50%` (also the default)
@@ -38,6 +40,7 @@ Horizontal alignment is given in the options as well:
 
 Different columns can of course have different alignments.
 
+###### Vertical Borders
 Columns can also get vertical divider lines via options:
 
     !# | 50%> | 50% |
