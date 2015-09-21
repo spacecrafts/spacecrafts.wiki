@@ -3,7 +3,7 @@ This is the draft and documentation of a simple special purpose markup language 
 The markup has three concepts:
 * directives `!x`: control how the following block is interpreted
 * substitutes `{y}`: identify non textual content through "keys"
-* formatting `*z*`, `_z_`, `` `z` ``: change the text rendering of the enclosed text 
+* formatting `+z+`, `*z*`, `_z_`, `` `z` ``: change the text rendering of the enclosed text 
 
 ## Directives
 * can have options stated directly after the directive (until the end of the line)
@@ -30,7 +30,7 @@ Creates a table with 3 columns:
 A sample table
 
     !# 50% 50%
-    	*Header 1*	*Header 2*
+    	+Header 1+	+Header 2+
 
     	row 1 1		row 1 2
 
@@ -58,3 +58,12 @@ This renders a table with two columns, first right aligned, second left aligned 
 
 
 ### Bullets `!*`
+
+## Formatting
+
+* Headings `+text+`
+* **bold** `*text*`
+* _italic_ `_text_`
+* `mono` `` `text` ``
+
+For mattings can **not** be nested.
