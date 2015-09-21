@@ -7,7 +7,8 @@ The markup has three concepts:
 
 ## Directives
 * can have options stated directly after the directive (until the end of the line)
-* tabs are "column" separators (the meaning of column depends on the directive)
+* tabs separate "columns" (the meaning of column depends on the directive)
+* empty lines separate "rows" (meaning depends on directive)
 * a directive starting at the beginning of the line ends at the next directive or letter at the beginning of a subsequent line.
 * a directive starting in the middle of the line ends with the end of the line or the next tab 
 
@@ -20,7 +21,13 @@ Width is given in pixel if no unit is specified or `%`. `*` stands for the _rest
 
     !# 100 * 50%
 
-Creates a table with 3 columns: 100px, rest of the available width and half of the total width.
+Creates a table with 3 columns: 
+
+1. 100px, 
+2. rest of the available width
+3. half of the total width.
+
+A sample table
 
     !# 50% 50%
     	*Header 1*	*Header 2*
