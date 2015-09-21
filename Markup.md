@@ -34,7 +34,7 @@ Horizontal alignment is given in the options as well:
 
 * left: `!# <50% <50%` (also the default)
 * right: `!# 50%> 50%>`
-* centre: `!# <50%> <50%>
+* centre: `!# <50%> <50%>`
 
 Different columns can of course have different alignments.
 
@@ -45,3 +45,6 @@ Columns can also get vertical divider lines via options:
 This renders a table with two columns, first right aligned, second left aligned with vertical lines left to the first, right to the second and between them. To get stronger dividers use more `|`s:
 
     !# | 50%> || 50% |
+
+
+### Bullets `!*`
