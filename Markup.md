@@ -3,4 +3,28 @@ This is the draft and documentation of a simple special purpose markup language 
 The markup has three concepts:
 * directives `!x`: control how the following block is interpreted
 * substitutes `{y}`: identify non textual content through "keys"
-* inline `*z*`, `` `z` ``: change the text rendering of the enclosed text 
+* formatting `*z*`, `_z_`, `` `z` ``: change the text rendering of the enclosed text 
+
+Scoping rules:
+* tabs are "column" separators (the meaning of column depends on the directive)
+* a directive starting at the beginning of the line ends at the next directive or letter at the beginning of a subsequent line.
+* a directive starting in the middle of the line ends with the end of the line or the next tab 
+
+### Table `!#`
+
+    !# <width1> <width2> ...
+
+Width is given in pixel if no unit is specified or `%`. `*` stands for the _rest_.
+
+    !# 100 * 50%
+
+Creates a table with 3 columns: 100px, rest of the available width and half of the total width.
+
+    !# 50% 50%
+    	*Header 1*	*Header 2*
+
+    	row 1 1		row 1 2
+
+    	row 2 1		row 2 2
+    	with more 	also here
+    	lines		{:D}
