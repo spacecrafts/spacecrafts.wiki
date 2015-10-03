@@ -65,3 +65,5 @@ In contrast to technologies that require a fix amount to be discovered the searc
 The basic chance depends on a planets type and the amount of rare materials already discovered. 
 The to discover rare materials on a specific planet is relative to the amount of labs on that planet.
 Labs on spacecrafts increase the chance to discover materials on planets close to them. 
+
+Change for discovery can become at most 50%. Meaning during 2 turns a depot should be discovered. 
