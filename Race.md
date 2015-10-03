@@ -55,6 +55,7 @@ Other are clearly more specialised and most likely weaker or harder to play.
  - only rocky/mineral-bearing planets allow "farming"
  - do not need energy corridors (hence cannot be entered but also cannot enter themselves)
  - don't build but "grow" space-crafts, no "automation" possible
+ - rare materials can be used to produce faster
  - do not need housing
  - more dependent on rare materials
  - better in finding rare materials
