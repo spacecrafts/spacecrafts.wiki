@@ -45,7 +45,7 @@ Technologies that attract leaders or improve research itself are scattered among
 ###### Base Costs
 The base costs increase with the number of technologies already researched.
 
-    20n + (n/2)*(n/2) + (n/3)*(n/3)*(n/3)
+    20n + (n/2)^2 + (n/3)^3
 
 This formula is designed particularly for 120 technologies.
 It is a moderate exponential growth with a smooth, almost linear start.
@@ -56,5 +56,5 @@ A player can supply 300-400 labs on such a planet producing 5 knowledge each per
 Through linkage this gets an increase by about a factor of 10. 400x4x10 = 16000/turn.
 So a focused planet can make even the last technology within about 5 turns.
 
-If a player focuses on research alone it should be possible to provide enough labs to maintain a rate of 1 technology per turn. It is however never possible to become faster than that. Knowledge "overflow" is kept everything even exceeding the following step will be lost and the following technology can first be chosen when the current is done what constraints to the maximum of 1 technology per turn.
+If a player focuses on research alone it should be possible to provide enough labs to maintain a rate of 1 technology per turn. It is however never possible to become faster than that. Knowledge "overflow" is kept, everything even exceeding the following step will be lost and the following technology can first be chosen when the current is done what constraints to the maximum of 1 technology per turn.
  
