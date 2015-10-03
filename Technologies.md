@@ -1,4 +1,4 @@
-## "Tech-Tree"
+## Tech-Wheel
 Technologies are organised in a web.
 This is a circle with 5 rings (levels) and 8 sections or branches. Think of a spider-web.
 A cell (a section within a ring) contains 1 technology on level 1, 2 on 2 and so forth.
@@ -57,4 +57,11 @@ Through linkage this gets an increase by about a factor of 10. 400x4x10 = 16000/
 So a focused planet can make even the last technology within about 5 turns.
 
 If a player focuses on research alone it should be possible to provide enough labs to maintain a rate of 1 technology per turn. It is however never possible to become faster than that. Knowledge "overflow" is kept, everything even exceeding the following step will be lost and the following technology can first be chosen when the current is done what constraints to the maximum of 1 technology per turn.
- 
+
+
+## Discovery of Rare Material Depots
+Research can also be used to discover rare materials.
+In contrast to technologies that require a fix amount to be discovered the search for rare materials is based on a chance to discover one. With more research put into discovery the chance increases. 
+The basic chance depends on a planets type and the amount of rare materials already discovered. 
+The to discover rare materials on a specific planet is relative to the amount of labs on that planet.
+Labs on spacecrafts increase the chance to discover materials on planets close to them. 
