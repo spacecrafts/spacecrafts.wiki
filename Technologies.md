@@ -66,5 +66,5 @@ The basic chance depends on a planets type and size and the amount of rare mater
 The chance to discover rare materials on a specific planet is related to the amount of labs on that planet. Labs in orbit equally increase chance of discovery for the planet they orbit.
 Labs on travelling spacecrafts always research technology even if player chooses to search for rare materials. 
 
-Change for discovery can become at most 50%. Meaning during 2 turns a depot should be discovered.
 The chance for discovery is tracked planet-wise. When putting research-points into discovery of rare materials the chance increases on those planets with staffed labs in proportion to the number of labs.
+When a rare material is discovered on a planet the chance for that planet is reset to the new base chance (to discover even further rare materials)
