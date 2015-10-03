@@ -62,8 +62,9 @@ If a player focuses on research alone it should be possible to provide enough la
 ## Discovery of Rare Material Depots
 Research can also be used to discover rare materials.
 In contrast to technologies that require a fix amount to be discovered the search for rare materials is based on a chance to discover one. With more research put into discovery the chance increases. 
-The basic chance depends on a planets type and the amount of rare materials already discovered. 
-The to discover rare materials on a specific planet is relative to the amount of labs on that planet.
-Labs on spacecrafts increase the chance to discover materials on planets close to them. 
+The basic chance depends on a planets type and size and the amount of rare materials already discovered. 
+The chance to discover rare materials on a specific planet is related to the amount of labs on that planet. Labs in orbit equally increase chance of discovery for the planet they orbit.
+Labs on travelling spacecrafts always research technology even if player chooses to search for rare materials. 
 
-Change for discovery can become at most 50%. Meaning during 2 turns a depot should be discovered. 
+Change for discovery can become at most 50%. Meaning during 2 turns a depot should be discovered.
+The chance for discovery is tracked planet-wise. When putting research-points into discovery of rare materials the chance increases on those planets with staffed labs in proportion to the number of labs.
