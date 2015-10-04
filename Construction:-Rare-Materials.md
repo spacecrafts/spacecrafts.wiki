@@ -19,7 +19,7 @@ If a planet can have 5 depots at maximum and 3 have been discovered already the 
 Discovery is only possible when at least one lab is searching for rare materials.
 Each lab staffed to search increases the actual chance per turn relative to the basis. 
 
-    chance-per-lab = basic-chance / 10
+    increase-per-lab-and-turn = basic-chance / 10
 
 So every 10 staffed labs the actual-chance is additionally increases by the basic-chance per turn.
 This does favour large planets as it is easier to have more labs. However, those also have to be build and maintained.
