@@ -16,5 +16,10 @@ Planets may however have already discovered rare materials that would exceed a m
 The basic chance to discover more depots decreases the more depots already have been discovered.
 If a planet can have 5 depots at maximum and 3 have been discovered already the basic chance is 2%.
 Discovery is only possible when at least one lab is searching for rare materials.
-Each lab added to search increases the actual chance by 0.1% per turn. 
+Each lab added to search increases the actual chance per turn relative to the basis. 
+
+    chance-per-lab = basic-chance / 10
+
+So every 10 staffed labs the actual-chance is additionally increases by the basic-chance per turn.
+
 After a discovery the actual chance is set to the new basic chance. 
