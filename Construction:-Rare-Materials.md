@@ -2,7 +2,7 @@ While planets hold concrete rare materials such as metals, crystals, earths and 
 
 Rare materials are the third game resource besides food and money.
 
-Each planet is a level of rare materials.
+Each planet has  one of the following levels for rare materials:
 
 1. poor (1%)
 2. sparse (2%)
