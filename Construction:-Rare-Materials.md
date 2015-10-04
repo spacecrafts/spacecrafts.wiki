@@ -22,4 +22,4 @@ Each lab added to search increases the actual chance per turn relative to the ba
 
 So every 10 staffed labs the actual-chance is additionally increases by the basic-chance per turn.
 
-After a discovery the actual chance is set to the new basic chance. 
+After a discovery the actual chance is reset to the new basic chance (that changes as there is one less possible depot). 
