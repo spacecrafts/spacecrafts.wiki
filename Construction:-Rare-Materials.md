@@ -11,10 +11,11 @@ Each planet has  one of the following levels for rare materials:
 5. rich (5%)
 
 The percentage states how many of a planets component slots at maximum can hide a depot of rare materials.For example a rich planet with 100 component slots can have 100*5% = 5 depots at maximum.
+This way rich large planets allow for about 30 depots.
 Planets may however have already discovered rare materials that would exceed a maximum of zero like a small poor planet would have. The chance to discover more depots than the maximum is zero.
 
 The basic chance to discover more depots decreases the more depots already have been discovered.
-If a planet can have 5 depots at maximum and 3 have been discovered already the basic chance is 5 - 2 = 2%.
+If a planet can have 5 depots at maximum and 3 have been discovered already the basic chance is 5 - 3 = 2%. 
 Discovery is only possible when at least one lab is searching for rare materials.
 Each lab added to search increases the actual chance per turn relative to the basis. 
 
