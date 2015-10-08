@@ -67,3 +67,25 @@ This renders a table with two columns, first right aligned, second left aligned 
 * `mono` `` `text` ``
 
 For mattings can **not** be nested.
+
+Maybe use separation of layout and content with placeholders marking positoons.
+
+```
+!#
+!   |   A   |    B  |   C  |
+
+!A
+
+whatever
+
+!B
+
+whatever
+
+!C 
+
+whatever
+```
+
+This does not read as nice in the markup but does scale/nest well.
+One also can use wildcards for "all further rows/columns"
