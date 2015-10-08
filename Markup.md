@@ -1,11 +1,14 @@
 This is the draft and documentation of a simple special purpose markup language used in the game source to describe tooltip and information content.
 
-The markup has four concepts:
+The markup has five concepts:
 * directives `!x`: control how the following block is interpreted
 * substitutes `{y}`: identify non textual content through "keys"
   (the keys `{0}`-`{9}` can be used for parameter keys what allows to define templates)
 * formatting `+z+`, `*z*`, `_z_`, `` `z` ``: change the text rendering of the enclosed text 
-* linkage `[target|label]`: target is a key name, label the text to show
+* linkage [`:label`]`:target:`: target is a key name, label the text to show
+* escaping: "Escaping" is done by doubling the character in question.
+  `::` = `:`, `++` = `+`, `__` = `_` and so forth.
+  Alternatively `{ ` ... ` }` with white-space on the inside can be used to mark text that should stay as it is. `{ do not interpret + here  }`
 
 ## Directives
 * can have options stated directly after the directive (until the end of the line)
