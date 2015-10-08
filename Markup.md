@@ -74,15 +74,15 @@ Maybe use separation of layout and content with placeholders marking positoons.
 !#
 !   |   A   |    B  |   C  |
 
-!A
+!A 50%
 
 whatever
 
-!B
+!B 30%
 
 whatever
 
-!C 
+!C 20%
 
 whatever
 !
@@ -91,3 +91,4 @@ whatever
 
 This does not read as nice in the markup but does scale/nest well.
 One also can use wildcards for "all further rows/columns"
+Also it allows to set options for the block at the block directive and those meant for the cells at the placeholders/marker directives.
