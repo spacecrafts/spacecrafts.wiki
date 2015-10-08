@@ -85,7 +85,9 @@ whatever
 !C 
 
 whatever
+!
 ```
+(`!` ends the block)
 
 This does not read as nice in the markup but does scale/nest well.
 One also can use wildcards for "all further rows/columns"
