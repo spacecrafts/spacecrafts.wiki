@@ -64,6 +64,12 @@ This renders a table with two columns, first right aligned, second left aligned 
 
 ### Bullets `!*`
 
+    !* A B C
+    !A foo
+    !B bar
+
+### Headings `!=`
+
 ## Formatting
 
 * Headings `+text+`
