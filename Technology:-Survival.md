@@ -86,3 +86,6 @@ Protection for civilists/workers during attacks. A bunker has a fix capacity, sa
 ##### 5 Field Capacitor
 Components attached to a shield to increase the recovery rate of the field.
 The more slots of field capacitors are attached the faster the field recovers during combat.
+
+##### 5 Mock-up
+A fake component that imitates some other component. Opponents with little knowledge about a ships design might mistakenly target the mock in the belief of causing great damage. A mock has a fix cost that is much lower than that of the mocked component. 
