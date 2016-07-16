@@ -41,7 +41,7 @@ Similar to drives reactors can be clustered into a bank, a compound composed of 
 
 ###### Types of Reactors
 
-*Fuel Cell*
+**Fuel Cell**
 
 Advantages:
 * high base output
@@ -51,15 +51,26 @@ Advantages:
 
 Disadvantages:
 * Requires rare materials
-* low bank effect (highest output up to 14 components)
-* cost is linear to size (components in a bank)
+* low bank effect (highest output up to 10 components)
 
 Application:
 * Smaller special purpose reactors (e.g. for weapon systems, shields, ...) that benefit from high robustness and  a decentraliserad design
 
 
-*Reactor*
+**Fusion Core**
 
 Advantages:
-* fair base points 
-*
+* fairly high base output
+* fairly good bank effect (best 10 to 50 components)
+* requires no rare materials
+
+Disadvantages:
+* fragile: high change to malfunction when damaged
+* may explode when damaged
+* moderate costs
+
+Application:
+Standard reactor; especially for medium size main reactors in space-ships, centralised design. 
+
+**Extractor**
+A high tech machine that extracts energy directly from the mass/energy "net" that is the universe.
