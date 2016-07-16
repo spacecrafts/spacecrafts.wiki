@@ -38,3 +38,18 @@ Another one might deliver less energy but is able to work at reduced levels when
 
 ###### Reactor-Banks
 Similar to drives reactors can be clustered into a bank, a compound composed of the same type of reactor slots working as a whole. In contrast to drive-banks a reactor-bank may have any shape as long as all slots are directly connected.
+
+###### Types of Reactors
+
+*Fuel Cell*
+
+Advantages:
+* high base points
+* robust (output decreases linearly with rate of damage as a bank is literally composed of lots of cells)
+
+Disadvantages:
+* Requires rare materials
+* low gain of banks (highest output up to 14 components)
+
+Application:
+* Smaller special purpose reactors (e.g. for weapon systems, shields, ...) that benefit from high robustness and  a decentraliserad design
