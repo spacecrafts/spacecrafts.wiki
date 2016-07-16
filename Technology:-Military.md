@@ -62,7 +62,7 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **2** mass-gun (mass)
 * **3** particle-cannon (mass+energy) a matter cannon that fires like a beam as particles are the ammunition (first, unlimited ammunition, can target components, requires energy to fire!)
 * **3** Turbo-charger (beam) attachment to any beam weapon
-* **3** ???
+* **3** armory (sorage for mass/missle amonition)
 * **4** Phaser (beam) more powerful laser that requires rare materials
 * **4** Plasma-cannon (mass+energy) more powerful cannon that requires rare materials
 * **4** Plasma torpedo (missile) more powerful missile that requires rare materials 
