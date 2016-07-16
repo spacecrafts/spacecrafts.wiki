@@ -90,5 +90,5 @@ The more slots of field capacitors are attached the faster the field recovers du
 ##### 5 Mock-up
 A fake component that imitates some other component. Opponents with little knowledge about a ships design might mistakenly target the mock in the belief of causing great damage. A mock has a fix cost that is much lower than that of the mocked component. 
 
-##### Fort
+##### 5 Fort
 A stronghold against invading troops (for surface only). Can shoot (X slots) horizontal and vertical along the "roads" (energy connectors). A fort has more hit-points than usual troops so it can negate some of them. As they have to move through the "roads" to get to interesting points they can hardly avoid confrontation. 
