@@ -4,7 +4,7 @@ Types of Weapons
 * Missiles (explosives/special)
 
 ### Beams/Rays
-Shoots rays of energy.
+Shoots rays of energy. The most flexible type of weapon system.
 
 Advantages
 * fires first
@@ -22,7 +22,7 @@ Disadvantages
 * cannot fire without energy
 
 ### Cannons
-Shoots smaller mass/matter projectiles.
+Shoots smaller mass/matter projectiles. Less flexible but difficult to counter weapon system.
 
 Advantages
 * damage ignores shields
@@ -36,7 +36,7 @@ Disadvantages
 * target speed has relevant impact on accuracy  
 
 ### Missiles
-Shoots larger matter/explosives/special.
+Shoots larger matter/explosives/special. Unflexible weapon system with slow but high damage. 
 
 Advantages
 * high damage
