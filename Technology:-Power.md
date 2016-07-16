@@ -73,4 +73,6 @@ Application:
 Standard reactor; especially for medium size main reactors in space-ships, centralised design. 
 
 **Extractor**
-A high tech machine that extracts energy directly from the mass/energy "net" that is the universe.
+A high tech machine that extracts energy directly from the fabric of space and time. It highly benefits from size as more volume can modify space/time so that energy is "extracted".
+
+Advantages:
