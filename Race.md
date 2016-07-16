@@ -13,7 +13,7 @@ In addition the player makes the following choices:
 * characteristic technology branch (also starting position for technology)
 * 1 level 1 technology
 * 3 components possible with the technology chosen
-* X points worth of race properties
+* X points worth of race abilities
 
 ## Abilities
 Abilities are properties that arise from the characteristics of a player's race.
