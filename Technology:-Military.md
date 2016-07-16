@@ -62,7 +62,7 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **2** mass-gun (mass)
 * **3** particle-cannon (mass+energy) a matter cannon that fires like a beam as particles are the ammunition (first, unlimited ammunition, can target components, requires energy to fire!)
 * **3** Turbo-charger (beam) attachment to any beam weapon
-* **3** armory (sorage for mass/missle amonition)
+* **3** armoury (storage for mass/missile ammunition)
 * **4** Phaser (beam) more powerful laser that requires rare materials
 * **4** Plasma-cannon (mass+energy) more powerful cannon that requires rare materials
 * **4** Plasma torpedo (missile) more powerful missile that requires rare materials 
@@ -71,11 +71,15 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **5** Self-destruct Mechanism (explosive) allows to destroy a ship when it has been disabled; requires ability to use like honour and valour.
 * **5** Disruptor (beam) less damage to shields, more damage to matter
 * **5** Stasis-Sphere (last)
-* **5** ???
+* **5** Energy Capacitor (beam addon)
 
 #### 3 Turbo-charger
 Attachment to any beam weapon adding an optional mode where the weapon shoots twice on the same target.
 While each shoot than has less damage the sum is higher as long as target has no shields. With operating shields the fix damage reduction by the shields also doubles whereby the turbo-mode becomes less effective.
+
+##### 5 Energy Capacitor
+Allows to store energy for beam weapons so instead of firing each turn the weapon is just fired every n turns. The effect is a damage n times as high hitting as a single occurrence. Depending on the shields of the target this might cause more damage and lead to a higher chance of malfunction in targeted components. 
+Also the capacitor can be used to "load" an attack that would not be possible otherwise. For example a ship with a cloaking field could load and thereby stay cloaked until it fires its first shorts. This would however give the opponent a chance to escape easily.  
 
 ##### 5 Stasis-Sphere
 Creates a sphere around the target that shifts it out of the time continuum. 
