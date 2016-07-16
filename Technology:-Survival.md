@@ -80,6 +80,9 @@ Disadvantages
 An addition to a shield system. Allows to create a strong impulse wave instead of a steady field that does increase the protection effect by some factor (like times 5 or so) for 1 turn. Afterwards the shields go down to zero and have to rebuild by their usual increments over time (turns).
 When using the field buffer to create an impulse wave the source can neither attach nor use scanners or similar equipment.
 
+##### 4 Bunker/Saverooms
+Protection for civilists/workers during attacks. A bunker has a fix capacity, say about 10-20 population units (X). The workers of the closest X buildings go into that particular bunker. Workers not protected by a bunker die when the component is damaged more than 50%.
+
 ##### 5 Field Capacitor
 Components attached to a shield to increase the recovery rate of the field.
 The more slots of field capacitors are attached the faster the field recovers during combat.
