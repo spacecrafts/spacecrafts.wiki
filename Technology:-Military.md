@@ -61,8 +61,8 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **2** laser (beam)
 * **2** mass-gun (mass)
 * **3** particle-cannon (mass+energy) a matter cannon that fires like a beam as particles are the ammunition (first, unlimited ammunition, can target components, requires energy to fire!)
-* **3** Turbo-charger (beam) attachment to any beam weapon
-* **3** armoury (storage for mass/missile ammunition)
+* **3** Turbo-charger (beam addon) attachment to any beam weapon
+* **3** armoury (mass/missile addon; ammunition storage)
 * **4** Phaser (beam) more powerful laser that requires rare materials
 * **4** Plasma-cannon (mass+energy) more powerful cannon that requires rare materials
 * **4** Plasma torpedo (missile) more powerful missile that requires rare materials 
@@ -76,6 +76,8 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 #### 3 Turbo-charger
 Attachment to any beam weapon adding an optional mode where the weapon shoots twice on the same target.
 While each shoot than has less damage the sum is higher as long as target has no shields. With operating shields the fix damage reduction by the shields also doubles whereby the turbo-mode becomes less effective.
+
+The charger has to have at least 1/4 of the slots as the weapon it is attached to.
 
 ##### 5 Energy Capacitor
 Allows to store energy for beam weapons so instead of firing each turn the weapon is just fired every n turns. The effect is a damage n times as high hitting as a single occurrence. Depending on the shields of the target this might cause more damage and lead to a higher chance of malfunction in targeted components. 
@@ -93,5 +95,3 @@ Disadvantages
 * Can only target "slow" targets (tractor-beam may help here)
 * Does not damage the target
 * attacks last
-
-The charger has to have 1/4 of the slots as the weapon it is attached to.
