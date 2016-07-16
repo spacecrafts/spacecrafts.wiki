@@ -1,3 +1,5 @@
+[reviewed]
+
 ## Tech-Wheel
 Technologies are organised in a web.
 This is a circle with 5 rings (levels) and 8 sections or branches. Think of a spider-web.
