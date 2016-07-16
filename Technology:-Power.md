@@ -44,12 +44,22 @@ Similar to drives reactors can be clustered into a bank, a compound composed of 
 *Fuel Cell*
 
 Advantages:
-* high base points
+* high base output
+* fairly low costs
 * robust (output decreases linearly with rate of damage as a bank is literally composed of lots of cells)
+* no risk of explosion
 
 Disadvantages:
 * Requires rare materials
-* low gain of banks (highest output up to 14 components)
+* low bank effect (highest output up to 14 components)
+* cost is linear to size (components in a bank)
 
 Application:
 * Smaller special purpose reactors (e.g. for weapon systems, shields, ...) that benefit from high robustness and  a decentraliserad design
+
+
+*Reactor*
+
+Advantages:
+* fair base points 
+*
