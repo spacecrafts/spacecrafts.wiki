@@ -9,12 +9,13 @@ Shoots rays of energy.
 Advantages
 * fires first
 * damage proportional to energy supply
-* unlimited ammunition
+* unlimited ammunition (given energy)
 * can target components
 * high chance to hit target
 * target speed has low impact on accuracy
 * damage upgrades automatically with lens technology
 * can be turbo-charged
+* can be "buffered" using energy capacitor
 
 Disadvantages
 * has to run through shields first
@@ -67,10 +68,10 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **4** Plasma-cannon (mass+energy) more powerful cannon that requires rare materials
 * **4** Plasma torpedo (missile) more powerful missile that requires rare materials 
 * **4** ???
-* **5** Tractor-beam (energy; largely increases the accuracy and chance to hit)
+* **5** Tractor-beam (beam; energy; largely increases the accuracy and chance to hit)
 * **5** Self-destruct Mechanism (explosive) allows to destroy a ship when it has been disabled; requires ability to use like honour and valour.
 * **5** Disruptor (beam) less damage to shields, more damage to matter
-* **5** Stasis-Sphere (last)
+* **5** Stasis-Sphere (beam*, last)
 * **5** Energy Capacitor (beam addon)
 
 #### 3 Turbo-charger
