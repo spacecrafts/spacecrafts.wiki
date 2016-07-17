@@ -74,24 +74,24 @@ As almost all components depend on energy to function reactors (that produce ene
 ## Weapons
 _Requires_: **T**ech-evel, **B**uilding costs (Structure), **R**are materials, **C**onsumption (Energy), 
 
-_Provides_: **F**requency (of fire), **D**amage, **M**odifier (Damage), **A**ccuracy
+_Provides_: **L**ag (fire delay), **D**amage, **M**odifier (Damage), **A**ccuracy
 
-| T | Name              | Type    | B | C    | F | D     | M (%) |
+| T | Name              | Type    | B | C    | L | D     | M (%) |
 |---|-------------------|---------|--:|-----:|--:|------:|------:|
-| 1 | rocket            | missile | ? | -    | ? |    10 |       |
-| 2 | laser             | beam    | ? | 4-8  | ? |   4-8 |       |
-| 2 | mass-gun          | mass    | ? | -    | ? |     6 |       |
-| 3 | particle-cannon   | beam    | ? | -    | ? |     ? |       |
-| 3 | Turbo-charger     | add-on  | ? | 2    | ? |     ? | 75+75 |
-| 3 | Armoury           | add-on  | ? | -    | ? |     ? |       |
-| 4 | Phaser            | beam    | ? | 5-10 | ? |     ? |       |
-| 4 | Plasma-cannon     | mass    | ? |    3 | ? |     ? |       |
-| 4 | Plasma torpedo    | missile | ? |    3 | ? |     ? |       |
-| 4 | Special Ammunition| add-on  | ? | -    | ? |     ? |  150  |
-| 5 | Tractor-beam      | beam    | ? |  10* | ? |     ? |       |
-| 5 | Self-destruct M.  | special | ? |    - | ? |     ? |       |
-| 5 | Disruptor         | beam    | ? | 6-12 | ? |     ? |       |
-| 5 | Stasis-Sphere     | beam    | ? |  10* | ? |     ? |       |
-| 5 | Energy Capacitor  | add-on  | ? | -    | ? |     ? |       |
+| 1 | rocket            | missile | ? | -    | 3 |    10 |       |
+| 2 | laser             | beam    | ? | 4-8  | 1 |   4-8 |       |
+| 2 | mass-gun          | mass    | ? | -    | 2 |     6 |       |
+| 3 | particle-cannon   | beam    | ? | -    | 1 |     ? |       |
+| 3 | Turbo-charger     | add-on  | ? | 2    |   |     ? | 75+75 |
+| 3 | Armoury           | add-on  | ? | -    |   |     ? |       |
+| 4 | Phaser            | beam    | ? | 5-10 | 1 |     ? |       |
+| 4 | Plasma-cannon     | mass    | ? |    3 | 2 |     ? |       |
+| 4 | Plasma torpedo    | missile | ? |    3 | 3 |     ? |       |
+| 4 | Special Ammunition| add-on  | ? | -    |   |     ? |  150  |
+| 5 | Tractor-beam      | beam    | ? |  10* | 4 |     ? |       |
+| 5 | Self-destruct M.  | special | ? |    - | 0 |     ? |       |
+| 5 | Disruptor         | beam    | ? | 6-12 | 1 |     ? |       |
+| 5 | Stasis-Sphere     | beam    | ? |  10* | 4 |     ? |       |
+| 5 | Energy Capacitor  | add-on  | ? | -    |   |     ? |       |
 
 * = Damage for encapsulation beams has to reach the structure of the target to put the weapon into effect. The damage is not applied to the target. 
