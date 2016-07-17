@@ -31,7 +31,7 @@ Advantages
 
 Disadvantages
 * fires second
-* limited ammunition (requires mass-storage or generators), 
+* limited ammunition (requires mass-storage), 
 * can only target larger components
 * target speed has relevant impact on accuracy  
 
