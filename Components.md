@@ -74,24 +74,29 @@ As almost all components depend on energy to function reactors (that produce ene
 ## Weapons
 _Requires_: **T**ech-evel, **B**uilding costs (Structure), **R**are materials, **C**onsumption (Energy), 
 
-_Provides_: **L**ag (fire delay), **D**amage, **M**odifier (Damage), **A**ccuracy
+_Provides_: **F**ire delay, **D**amage, **M**odifier (Damage), **V**elocity
 
-| T | Name              | Type    | B | C    | L | D     | M (%) |
-|---|-------------------|---------|--:|-----:|--:|------:|------:|
-| 1 | rocket            | missile | ? | -    | 3 |    10 |       |
-| 2 | laser             | beam    | ? | 1-8  | 1 |   1-8 |       |
-| 2 | mass-gun          | mass    | ? | -    | 2 |     6 |       |
-| 3 | particle-cannon   | beam    | ? | -    | 1 |     ? |       |
-| 3 | Turbo-charger     | add-on  | ? | 2    |   |     ? | 75+75 |
-| 3 | Armoury           | add-on  | ? | -    |   |     ? |       |
-| 4 | Phaser            | beam    | ? | 1-8  | 1 |     ? |       |
-| 4 | Plasma-cannon     | mass    | ? |    3 | 2 |     ? |       |
-| 4 | Plasma torpedo    | missile | ? |    3 | 3 |     ? |       |
-| 4 | Special Ammunition| add-on  | ? | -    |   |     ? |  150  |
-| 5 | Tractor-beam      | beam    | ? |  10* | 4 |     ? |       |
-| 5 | Self-destruct M.  | special | ? |    - | 0 |     ? |       |
-| 5 | Disruptor         | beam    | ? | 6-12 | 1 |     ? |       |
-| 5 | Stasis-Sphere     | beam    | ? |  10* | 4 |     ? |       |
-| 5 | Energy Capacitor  | add-on  | ? | -    |   |     ? |       |
+| T | Name              | Type    | B | R | C    | F | D     | M (%) | V  | L  |
+|---|-------------------|---------|--:|--:|-----:|--:|------:|------:|---:|---:| 
+| 1 | rocket            | missile | ? | - | -    | 3 |    10 |       | 15 | 1% |
+| 2 | laser             | beam    | ? | - | 1-8  | 1 |   1-8 |       | 80 | ?% |
+| 2 | mass-gun          | mass    | ? | - | -    | 2 |     6 |       | 20 | ?% |
+| 3 | particle-cannon   | mass    | ? | - | 3    | 1 |     ? |       | 50 | ?% |
+| 3 | Turbo-charger     | add-on  | ? | - | 2    |   |     ? | 75+75 |    |    |
+| 3 | Armoury           | add-on  | ? | - | -    |   |     ? |       |    |    |
+| 4 | Phaser            | beam    | ? | ? | 1-8  | 1 |     ? |       | 80 | ?% |
+| 4 | Plasma-cannon     | mass    | ? | ? |    3 | 2 |     ? |       | 40 | ?% |
+| 4 | Plasma torpedo    | missile | ? | ? |    3 | 3 |     ? |       | 20 | ?% |
+| 4 | Special Ammunition| add-on  | ? | ? | -    |   |     ? |  150  |    |    |
+| 5 | Tractor-beam      | beam    | ? |   |  10* | 4 |     ? |       | 30 | ?% |
+| 5 | Self-destruct M.  | special | ? |   |    - | 0 |   500 |       |    |    |
+| 5 | Disruptor         | beam    | ? | ? | 6-12 | 1 |     ? |       | 70 | ?% |
+| 5 | Stasis-Sphere     | beam    | ? | ? |  10* | 4 |     ? |       | 30 | ?% |
+| 5 | Energy Capacitor  | add-on  | ? |   | -    |   |     ? |       |    |    |
 
 * = Damage for encapsulation beams has to reach the structure of the target to put the weapon into effect. The damage is not applied to the target. 
+
+##### Velocity
+A higher velocity makes a weapons damage more independent from the targets speed.
+Fast targets might get less damage if they partially outpace the weapons velocity.
+The concrete formula has to be defined.
