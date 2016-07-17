@@ -70,3 +70,22 @@ Without utilising linkage this would obviously require exactly 50% of the space 
 
 ###### Energy
 As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
+
+## Weapons
+| L | Name              | Type    |
+|---|:-----------------:|---------|
+| 1 | rocket            | missile |
+| 2 | laser             | beam    |
+| 2 | mass-gun          | mass    |
+| 3 | particle-cannon   | mass    |
+| 3 | Turbo-charger     | add-on  |
+| 3 | Armoury           | add-on  |
+| 4 | Phaser            | beam    | 
+| 4 | Plasma-cannon     | mass    |
+| 4 | Plasma torpedo    | missile |
+| 4 | Special Ammunition| add-on  |
+| 5 | Tractor-beam      | beam    |
+| 5 | Self-destruct M.  | special |
+| 5 | Disruptor         | beam    |
+| 5 | Stasis-Sphere     | beam    |
+| 5 | Energy Capacitor  | add-on  |
