@@ -66,13 +66,13 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **3** Armoury (mass/missile addon; ammunition storage)
 * **4** Phaser (beam) more powerful laser that requires rare materials
 * **4** Plasma-cannon (mass+energy) more powerful cannon that requires energy as well
-* **4** Plasma torpedo (missile) more powerful missile that requires rare materials 
-* **4** Special Ammunition (mass addon to increase damage)
+* **4** Plasma torpedo (missile+energy) more powerful missile that requires energy to fire
+* **4** Special Ammunition (mass add-on to increase damage)
 * **5** Tractor-beam (beam; energy; largely increases the accuracy and chance to hit)
 * **5** Self-destruct Mechanism (explosive) allows to destroy a ship when it has been disabled; requires ability to use like honour and valour.
-* **5** Disruptor (beam) less damage to shields, more damage to matter
-* **5** Stasis-Sphere (beam*, last)
-* **5** Energy Capacitor (beam addon)
+* **5** Disruptor (beam) less damage to shields, more damage to matter; requires rare materials
+* **5** Stasis-Sphere (beam*, fires last)
+* **5** Energy Capacitor (beam add-on)
 
 ##### 3 Turbo-charger
 Attachment to any beam weapon adding an optional mode where the weapon shoots twice on the same target.
