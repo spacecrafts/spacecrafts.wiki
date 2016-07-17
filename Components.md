@@ -79,12 +79,12 @@ _Provides_: **L**ag (fire delay), **D**amage, **M**odifier (Damage), **A**ccurac
 | T | Name              | Type    | B | C    | L | D     | M (%) |
 |---|-------------------|---------|--:|-----:|--:|------:|------:|
 | 1 | rocket            | missile | ? | -    | 3 |    10 |       |
-| 2 | laser             | beam    | ? | 4-8  | 1 |   4-8 |       |
+| 2 | laser             | beam    | ? | 1-8  | 1 |   1-8 |       |
 | 2 | mass-gun          | mass    | ? | -    | 2 |     6 |       |
 | 3 | particle-cannon   | beam    | ? | -    | 1 |     ? |       |
 | 3 | Turbo-charger     | add-on  | ? | 2    |   |     ? | 75+75 |
 | 3 | Armoury           | add-on  | ? | -    |   |     ? |       |
-| 4 | Phaser            | beam    | ? | 5-10 | 1 |     ? |       |
+| 4 | Phaser            | beam    | ? | 1-8  | 1 |     ? |       |
 | 4 | Plasma-cannon     | mass    | ? |    3 | 2 |     ? |       |
 | 4 | Plasma torpedo    | missile | ? |    3 | 3 |     ? |       |
 | 4 | Special Ammunition| add-on  | ? | -    |   |     ? |  150  |
