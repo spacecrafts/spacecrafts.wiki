@@ -63,22 +63,26 @@ Weapons can also be combined to banks that work as a whole. As usual the overall
 * **2** mass-gun (mass)
 * **3** particle-cannon (mass+energy) a matter cannon that fires like a beam as particles are the ammunition (first, unlimited ammunition, can target components, requires energy to fire!)
 * **3** Turbo-charger (beam addon) attachment to any beam weapon
-* **3** armoury (mass/missile addon; ammunition storage)
+* **3** Armoury (mass/missile addon; ammunition storage)
 * **4** Phaser (beam) more powerful laser that requires rare materials
-* **4** Plasma-cannon (mass+energy) more powerful cannon that requires rare materials
+* **4** Plasma-cannon (mass+energy) more powerful cannon that requires energy as well
 * **4** Plasma torpedo (missile) more powerful missile that requires rare materials 
-* **4** Enter Gate (allows to enter other ships)
+* **4** Special Ammunition (mass addon to increase damage)
 * **5** Tractor-beam (beam; energy; largely increases the accuracy and chance to hit)
 * **5** Self-destruct Mechanism (explosive) allows to destroy a ship when it has been disabled; requires ability to use like honour and valour.
 * **5** Disruptor (beam) less damage to shields, more damage to matter
 * **5** Stasis-Sphere (beam*, last)
 * **5** Energy Capacitor (beam addon)
 
-#### 3 Turbo-charger
+##### 3 Turbo-charger
 Attachment to any beam weapon adding an optional mode where the weapon shoots twice on the same target.
 While each shoot than has less damage the sum is higher as long as target has no shields. With operating shields the fix damage reduction by the shields also doubles whereby the turbo-mode becomes less effective.
 
 The charger has to have at least 1/4 of the slots as the weapon it is attached to.
+
+##### 4 Special Ammunition
+A add-on for mass-cannons to have them fire rare materials that are more destructive for the opponents structure. Like an Armoury the special ammunition depot provides a fix volume of ammunition. Depending on the cannon size this leads to X turns of special ammunition.
+Special ammunition requires lots of rare materials to build.
 
 ##### 5 Energy Capacitor
 Allows to store energy for beam weapons so instead of firing each turn the weapon is just fired every n turns. The effect is a damage n times as high hitting as a single occurrence. Depending on the shields of the target this might cause more damage and lead to a higher chance of malfunction in targeted components. 
