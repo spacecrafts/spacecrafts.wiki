@@ -91,6 +91,7 @@ Disadvantages:
 
 Application:
 Medium to large main reactors for spaceships. Especially beneficial for warships meant for conquering larger areas as no fuel has to be provided.
+Also good choice for planetary main reactors when using a centralised design. This is however prone to attacks.
 
 ### Fuel
 Reactor fuel is implicit in reactor components. However fuel based reactors can run out of fuel. 
