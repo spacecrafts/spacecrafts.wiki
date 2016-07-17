@@ -52,6 +52,7 @@ Advantages:
 Disadvantages:
 * Requires rare materials
 * low bank effect (highest output up to 10 components)
+* requires fuel
 
 Application:
 * Smaller special purpose reactors (e.g. for weapon systems, shields, ...) that benefit from high robustness and  a decentraliserad design
@@ -68,11 +69,29 @@ Disadvantages:
 * fragile: high change to malfunction when damaged
 * may explode when damaged
 * moderate costs
+* requires fuel
 
 Application:
 Standard reactor; especially for medium size main reactors in space-ships, centralised design. 
 
+
 **Extractor**
-A high tech machine that extracts energy directly from the fabric of space and time. It highly benefits from size as more volume can modify space/time so that energy is "extracted".
+
+A high-tech machine that extracts energy directly from the fabric of space and time. It highly benefits from size as more space/time volume can be modified so that energy is "extracted".
 
 Advantages:
+* high bank factor (best in large sizes)
+* enduring: does not require fuel
+
+Disadvantages:
+* vulnerable: has to have at least 1/4 of its component cells being at an outer edge
+* requires rare materials
+* high costs
+* has breaking point (malfunction when damaged more than 25%)
+
+Application:
+Medium to large main reactors for spaceships. Especially beneficial for warships meant for conquering larger areas as no fuel has to be provided.
+
+### Fuel
+Reactor fuel is implicit in reactor components. However fuel based reactors can run out of fuel. 
+Fuel is filled as soon as a ship orbits a friendly planet that has been established for at least X (say 10) turns. A ship out of fuel is assumed to drivt in space waiting for help. Refuel is provided in time it takes to reach the ship from the nearest friendly planet with an average drive.
