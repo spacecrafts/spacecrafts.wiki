@@ -72,24 +72,26 @@ Without utilising linkage this would obviously require exactly 50% of the space 
 As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
 
 ## Weapons
-_Requires_: **T**ech-evel, Building costs (Structure), **C**onsumption (Energy)
+_Requires_: **T**ech-evel, **B**uilding costs (Structure), **R**are materials, **C**onsumption (Energy), 
 
-_Provides_: **D**amage, **M**odifier (Damage)
+_Provides_: **F**requency (of fire), **D**amage, **M**odifier (Damage), **A**ccuracy
 
-| T | Name              | Type    | B | C | D  |
-|---|-------------------|---------|--:|--:|---:|
-| 1 | rocket            | missile | ? | - | 10 |
-| 2 | laser             | beam    | ? | 4 |  5 |
-| 2 | mass-gun          | mass    | ? | - |  6 |
-| 3 | particle-cannon   | beam    | ? | - |  ? |
-| 3 | Turbo-charger     | add-on  | ? | 1 |  ? |
-| 3 | Armoury           | add-on  | ? | - |  ? |
-| 4 | Phaser            | beam    | ? | 5 |  ? |
-| 4 | Plasma-cannon     | mass    | ? | 3 |  ? |
-| 4 | Plasma torpedo    | missile | ? | 3 |  ? |
-| 4 | Special Ammunition| add-on  | ? | - |  ? |
-| 5 | Tractor-beam      | beam    | ? | 5 |  ? |
-| 5 | Self-destruct M.  | special | ? | - |  ? |
-| 5 | Disruptor         | beam    | ? | 6 |  ? |
-| 5 | Stasis-Sphere     | beam    | ? | 6 |  ? |
-| 5 | Energy Capacitor  | add-on  | ? | - |  ? |
+| T | Name              | Type    | B | C    | F | D     | M (%) |
+|---|-------------------|---------|--:|-----:|--:|------:|------:|
+| 1 | rocket            | missile | ? | -    | ? |    10 |       |
+| 2 | laser             | beam    | ? | 4-8  | ? |   4-8 |       |
+| 2 | mass-gun          | mass    | ? | -    | ? |     6 |       |
+| 3 | particle-cannon   | beam    | ? | -    | ? |     ? |       |
+| 3 | Turbo-charger     | add-on  | ? | 2    | ? |     ? | 75+75 |
+| 3 | Armoury           | add-on  | ? | -    | ? |     ? |       |
+| 4 | Phaser            | beam    | ? | 5-10 | ? |     ? |       |
+| 4 | Plasma-cannon     | mass    | ? |    3 | ? |     ? |       |
+| 4 | Plasma torpedo    | missile | ? |    3 | ? |     ? |       |
+| 4 | Special Ammunition| add-on  | ? | -    | ? |     ? |  150  |
+| 5 | Tractor-beam      | beam    | ? |  10* | ? |     ? |       |
+| 5 | Self-destruct M.  | special | ? |    - | ? |     ? |       |
+| 5 | Disruptor         | beam    | ? | 6-12 | ? |     ? |       |
+| 5 | Stasis-Sphere     | beam    | ? |  10* | ? |     ? |       |
+| 5 | Energy Capacitor  | add-on  | ? | -    | ? |     ? |       |
+
+* = Damage for encapsulation beams has to reach the structure of the target to put the weapon into effect. The damage is not applied to the target. 
