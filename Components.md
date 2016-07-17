@@ -72,27 +72,30 @@ Without utilising linkage this would obviously require exactly 50% of the space 
 As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
 
 ## Weapons
-_Requires_: **T**ech-evel, **B**uilding costs (Structure), **R**are materials, **C**onsumption (Energy), 
+_Requires_: **T**ech-evel, **B**uilding costs (Structure), **R**are materials, **C**onsumption (Energy), **A**mmunition
 
-_Provides_: **F**ire delay, **D**amage, **M**odifier (Damage), **V**elocity
+_Provides_: **F**ire delay, **D**amage, **M**odifier (Damage), **V**elocity, **W**eapons store
 
-| T | Name              | Type    | B | R | C    | F | D     | M (%) | V  | L  |
-|---|-------------------|---------|--:|--:|-----:|--:|------:|------:|---:|---:| 
-| 1 | rocket            | missile | ? | - | -    | 3 |    10 |       | 15 | 1% |
-| 2 | laser             | beam    | ? | - | 1-8  | 1 |   1-8 |       | 80 | ?% |
-| 2 | mass-gun          | mass    | ? | - | -    | 2 |     6 |       | 20 | ?% |
-| 3 | particle-cannon   | mass    | ? | - | 3    | 1 |     ? |       | 50 | ?% |
-| 3 | Turbo-charger     | add-on  | ? | - | 2    |   |     ? | 75+75 |    |    |
-| 3 | Armoury           | add-on  | ? | - | -    |   |     ? |       |    |    |
-| 4 | Phaser            | beam    | ? | ? | 1-8  | 1 |     ? |       | 80 | ?% |
-| 4 | Plasma-cannon     | mass    | ? | ? |    3 | 2 |     ? |       | 40 | ?% |
-| 4 | Plasma torpedo    | missile | ? | ? |    3 | 3 |     ? |       | 20 | ?% |
-| 4 | Special Ammunition| add-on  | ? | ? | -    |   |     ? |  150  |    |    |
-| 5 | Tractor-beam      | beam    | ? |   |  10* | 4 |     ? |       | 30 | ?% |
-| 5 | Self-destruct M.  | special | ? |   |    - | 0 |   500 |       |    |    |
-| 5 | Disruptor         | beam    | ? | ? | 6-12 | 1 |     ? |       | 70 | ?% |
-| 5 | Stasis-Sphere     | beam    | ? | ? |  10* | 4 |     ? |       | 30 | ?% |
-| 5 | Energy Capacitor  | add-on  | ? |   | -    |   |     ? |       |    |    |
+| T | Name              | Type    | B | R | C    | A | F | D     | M (%) | V  | W | L  |
+|---|-------------------|---------|--:|--:|-----:|--:|--:|------:|------:|---:|--:|---:| 
+| 1 | rocket            | missile | ? | - | -    | 1 | 3 |    10 |       | 15 |   | 3% |
+| 4 | Plasma torpedo    | missile | ? | ? |    3 | 1 | 3 |     ? |       | 30 |   | ?% |
+|---|-------------------|---------|--:|--:|-----:|--:|--:|------:|------:|---:|--:|---:| 
+| 2 | mass-gun          | mass    | ? | - | -    | 1 | 2 |     6 |       | 20 |   | 3% |
+| 3 | particle-cannon   | mass    | ? | - | 3    | - | 1 |     ? |       | 50 |   | ?% |
+| 4 | Plasma-cannon     | mass    | ? | ? |    3 | 1 | 2 |     ? |       | 40 |   | ?% |
+| 3 | Armoury           | add-on  | ? | - | -    |   |   |     ? |  100  |    | 5 |    |
+| 4 | X-Armoury         | add-on  | ? | ? | -    |   |   |     ? |  150  |    | 5 |    |
+|---|-------------------|---------|--:|--:|-----:|--:|--:|------:|------:|---:|--:|---:| 
+| 2 | laser             | beam    | ? | - | 1-8  | - | 1 |   1-8 |       | 80 |   | 4% |
+| 4 | Phaser            | beam    | ? | ? | 1-8  | - | 1 |     ? |       | 80 |   | 5% |
+| 5 | Tractor-beam      | beam    | ? | - |  10* | - | 4 |     ? |       | 30 |   | ?% |
+| 5 | Disruptor         | beam    | ? | ? | 6-12 | - | 1 |     ? |       | 70 |   | ?% |
+| 5 | Stasis-Sphere     | beam    | ? | ? |  10* | - | 4 |     ? |       | 30 |   | ?% |
+| 3 | Turbo-charger     | add-on  | ? | - | 2    |   |   |     ? | 75+75 |    |   |    |
+| 5 | Energy Capacitor  | add-on  | ? | - | -    |   |   |     ? |       |    |   |    |
+|---|-------------------|---------|--:|--:|-----:|--:|--:|------:|------:|---:|--:|---:| 
+| 5 | Self-destruct M.  | special | ? | - |    - | - | 0 |   500 |       |    |   |    |
 
 * = Damage for encapsulation beams has to reach the structure of the target to put the weapon into effect. The damage is not applied to the target. 
 
