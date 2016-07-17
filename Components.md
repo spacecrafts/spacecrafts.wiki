@@ -72,20 +72,24 @@ Without utilising linkage this would obviously require exactly 50% of the space 
 As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
 
 ## Weapons
-| L | Name              | Type    |
-|---|:-----------------:|---------|
-| 1 | rocket            | missile |
-| 2 | laser             | beam    |
-| 2 | mass-gun          | mass    |
-| 3 | particle-cannon   | mass    |
-| 3 | Turbo-charger     | add-on  |
-| 3 | Armoury           | add-on  |
-| 4 | Phaser            | beam    | 
-| 4 | Plasma-cannon     | mass    |
-| 4 | Plasma torpedo    | missile |
-| 4 | Special Ammunition| add-on  |
-| 5 | Tractor-beam      | beam    |
-| 5 | Self-destruct M.  | special |
-| 5 | Disruptor         | beam    |
-| 5 | Stasis-Sphere     | beam    |
-| 5 | Energy Capacitor  | add-on  |
+_Requires_: **T**ech-evel, Building costs (Structure), **C**onsumption (Energy)
+
+_Provides_: **D**amage, **M**odifier (Damage)
+
+| T | Name              | Type    | B | C | D  |
+|---|-------------------|---------|--:|--:|---:|
+| 1 | rocket            | missile | ? | - | 10 |
+| 2 | laser             | beam    | ? | 4 |  5 |
+| 2 | mass-gun          | mass    | ? | - |  6 |
+| 3 | particle-cannon   | beam    | ? | - |  ? |
+| 3 | Turbo-charger     | add-on  | ? | 1 |  ? |
+| 3 | Armoury           | add-on  | ? | - |  ? |
+| 4 | Phaser            | beam    | ? | 5 |  ? |
+| 4 | Plasma-cannon     | mass    | ? | 3 |  ? |
+| 4 | Plasma torpedo    | missile | ? | 3 |  ? |
+| 4 | Special Ammunition| add-on  | ? | - |  ? |
+| 5 | Tractor-beam      | beam    | ? | 5 |  ? |
+| 5 | Self-destruct M.  | special | ? | - |  ? |
+| 5 | Disruptor         | beam    | ? | 6 |  ? |
+| 5 | Stasis-Sphere     | beam    | ? | 6 |  ? |
+| 5 | Energy Capacitor  | add-on  | ? | - |  ? |
