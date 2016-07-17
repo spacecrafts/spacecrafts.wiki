@@ -31,9 +31,9 @@ _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdo
 | Lab         | 3 | 3 | 1 |          |          |          | 2/0 _4/0_|          |   |   | 3%|
 | Academy     | 3 | 2 | 1 |          |          |          |          | 2/0 _4/0_|   |   | 3%|
 | Regen-bay*  | 2 | 3 | 0 |          |          |          |          |          | 2 |   | 1%|
-| Fuel cell   | ? | - | - |          |          |          |          |          |   | 9 | 1%|
-| Fusion Core | ? | - | - |          |          |          |          |          |   | 7 | 3%|
-| Extractor   | ? | - | - |          |          |          |          |          |   | 6 | 5%|
+| Fuel cell   | 1 | - | - |          |          |          |          |          |   | 9 | 1%|
+| Fusion Core | 2 | - | - |          |          |          |          |          |   | 7 | 3%|
+| Extractor   | 3 | - | - |          |          |          |          |          |   | 6 | 5%|
 
 (figures: with-worker/without _automated-with-worker/without_)
 
