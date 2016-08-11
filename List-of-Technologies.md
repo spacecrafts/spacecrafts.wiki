@@ -25,6 +25,9 @@ see [[Technology: Survival]]
 ##### Shift-Frequency-Oscillator
 constantly changes shield frequency so that scanners can no longer make shields non-effective by reading their frequency
 
+##### Transporter
+Each cell of transporters can transport a unit. Transporters need much energy. Benefit is that one can enter an enemies ship directly on any corridor cell. Symbol: A circle with little lines or stars (like in the beam sequence in Enterprise).
+
 ##### Field-Scanner
 allows to get insights about all kinds of force-fields like shields or tractor-beams. Insight make them less or non-effective.
 
