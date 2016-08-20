@@ -1,20 +1,4 @@
-## Resources
-###### Food
-Biospheres, Farms and Domes produce food. Each population unit requires one unit of food to maintain. 
-The overflow is accumulated. Every 10 (or 15 for slower game) food units of overflow the population grows by one unit. Similarly it shrinks by one unit if -10 (or -15) underflow has been accumulated.
-
-The required overflow for growth has to be linear as population ranges from 1 to about 1000 at the maximum. Any non linear requirement would quickly exceed sensible numbers. Also it is naturally the other way around: the more people there are the easier it is to grow as long as there are equally amounts of food for each of them.
-
-###### Knowledge
-Used to research technologies and discover rare materials.
-With each technology discovered it gets harder to discover the next.
-Similar with each rare material discovered it gets harder to discover the next.
-Harder means it will require more knowledge (points).
-
-###### Wisdom
-Wisdom attracts great leaders. The wisdom a player accumulates symbolises his ability to see beyond the edge of his current understanding. Therefore, when employing a leader the wisdom reduces as the basis has changed to a higher level. Leaders themselves and the interaction with leaders has influence on the wisdom level of a player. Besides the benefits leaders provide wisdom also has positive influence on the players diplomatic reputation. 
-
-## Economic Components
+## Resource-Related Components
 
 _Require:_ **B**uilding costs (Structure), **C**onsumption (Energy), **P**opulation
 
