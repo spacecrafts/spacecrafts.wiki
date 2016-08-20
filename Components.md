@@ -23,37 +23,6 @@ _Provide:_ **S**tructure, **F**ood, **R**are Materials, **K**nowledge, **W**isdo
 
 _*_ = robotic races use these instead of biospheres, farms and domes
 
-###### Staff
-Each component can be staffed with one worker. Their output usually increases when they are stuffed.
-Yards work a bit differently. The yard itself provides a fix amount. Every yard worker adds to it. 
-But many workers can work at one yard. This is not the case for the other components.
-Building many yards, however, is useful to increase the fix output.
-
-###### Housing
-For each population unit one housing unit is required. 
-One unit of population is used to work in a certain profession.
-
-###### Farming
-Farms can only be build on planets suitable for the race.
-Technology might make farming possible on some more planets.
-
-###### Automation
-For each resource there is a technology that allows to automate the work to some degree.
-Once discovered all components (newly build as well as existing) count as automated and provide the higher output figures.
-
-###### Linkage
-When components of the same type are build next to each other they are linked together and provide a more efficient larger whole. The linkage are percent points gained for each component in a whole.
-The output of a whole is increased by the total percent points of whole. Fractions are floored.
-For example 2 dome components provide 
-
-    food:    4x3 + 4x3%x(4x3) = 12 + (12%*12) = 12 + 1,44 => 12 + 1 = 13
-    housing: 2x2 + 2x3%x(2x2) = 4 + (4%*4) = 4 + 0,16 => 4 + 0 = 4
-
-Using linkage all of the maximal 1024 components can be staffed using about 12% of the population for domes/biospheres.
-Without utilising linkage this would obviously require exactly 50% of the space and workforce as each provides housing for 2 population units.
-
-###### Energy
-As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
 
 ## Weapons
 _Requires_: **T**ech-evel, **B**uilding costs (Structure), **R**are materials, **C**onsumption (Energy), **A**mmunition (used)
