@@ -5,19 +5,19 @@ The overflow is accumulated per structure as `STRUCTURE.STOCK`. Every 10 (or say
 
 The required overflow for growth has to be linear as population ranges from 1 to about 1000 at the maximum. Any non linear requirement would quickly exceed sensible numbers. Also it is naturally the other way around: the more people there are the easier it is to grow as long as there are equally amounts of food for each of them.
 
+###### Wisdom
+Wisdom attracts great leaders. The wisdom a player accumulates (`PLAYER.WISDOM`) symbolises his ability to see beyond the edge of his current understanding. Therefore, when employing a leader the wisdom reduces as the basis has changed to a higher level. Leaders themselves and the interaction with leaders has influence on the wisdom level of a player. Besides the benefits leaders provide wisdom also has positive influence on the players diplomatic reputation. 
+
 ###### Knowledge
 Used to research technologies and discover rare materials.
 With each technology discovered it gets harder to discover the next.
 Similar with each rare material discovered it gets harder to discover the next.
 Harder means it will require more knowledge (points).
 
-###### Wisdom
-Wisdom attracts great leaders. The wisdom a player accumulates symbolises his ability to see beyond the edge of his current understanding. Therefore, when employing a leader the wisdom reduces as the basis has changed to a higher level. Leaders themselves and the interaction with leaders has influence on the wisdom level of a player. Besides the benefits leaders provide wisdom also has positive influence on the players diplomatic reputation. 
+Yet knowledge is a concept, it cannot be stockpiled. Instead research directly reduces the points still required to complete the technology under research (`PLAYER.BREAKTHROUGH`). 
+When research isn't completed (but changed to another technology) the progress is lost. Other models get to complicated with the way the tech-wheel works.
 
-###### Energy
-As almost all components depend on energy to function reactors (that produce energy) are an essential part of economics even if they do not directly produce an economic output. Reactors of the future, however, are almost fully automated machines that do not require staff.
-
-###### Rare Marterials
+###### Rare Materials
 Each planet has  one of the following levels for rare materials:
 
 1. poor (1%)
@@ -42,6 +42,8 @@ This does favour large planets as it is easier to have more labs. However, those
 
 After a discovery the actual chance is reset to the new basic chance (that changes as there is one less possible depot). 
 
+###### Energy*
+Almost all structure components depend on energy to work. This resource is not accumulated over turns but supplied and used during each round (in battle) or required to have a spaceship travel. Reactors of the future, however, are almost fully automated machines that do not require staff.
 
 ## Professions
 
