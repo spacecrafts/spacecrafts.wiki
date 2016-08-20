@@ -1,0 +1,2 @@
+### HUD (head-up-display)
+On top of most screen the HUD will show the population increase, the total structure build, the total knowledge gained and remaining for next tech, the total wisdom gained and the level of wisdom of the player as well as the total rare materials collected and their total gain per turn.
