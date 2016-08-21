@@ -48,6 +48,8 @@ Harder means it will require more knowledge (points).
 Yet knowledge is a concept, it cannot be stockpiled. Instead research directly reduces the points still required to complete the technology under research (`PLAYER.BREAKTHROUGH`). 
 When research isn't completed (but changed to another technology) the progress is lost. Other models get to complicated with the way the tech-wheel works.
 
+###### Reputation
+A players reputations results from its actions. Technologies, leaders and such do raise the reputation, inconsistent actions lower it.  
 
 ## Professions
 
