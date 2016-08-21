@@ -6,18 +6,6 @@ Every 10 (or say 15 for a slower game) food units of overflow the population gro
 
 The required overflow for growth has to be linear as population ranges from 1 to about 1000 at the maximum. Any non linear requirement would quickly exceed sensible numbers. Also it is naturally the other way around: the more people there are the easier it is to grow as long as there are equally amounts of food for each of them.
 
-###### Wisdom
-Wisdom attracts great leaders. The wisdom a player accumulates (`PLAYER.WISDOM`) symbolises his ability to see beyond the edge of his current understanding. Therefore, when employing a leader the wisdom reduces as the basis has changed to a higher level. Leaders themselves and the interaction with leaders has influence on the wisdom level of a player. Besides the benefits leaders provide wisdom also has positive influence on the players diplomatic reputation. 
-
-###### Knowledge
-Used to research technologies and discover rare materials.
-With each technology discovered it gets harder to discover the next.
-Similar with each rare material discovered it gets harder to discover the next.
-Harder means it will require more knowledge (points).
-
-Yet knowledge is a concept, it cannot be stockpiled. Instead research directly reduces the points still required to complete the technology under research (`PLAYER.BREAKTHROUGH`). 
-When research isn't completed (but changed to another technology) the progress is lost. Other models get to complicated with the way the tech-wheel works.
-
 ###### Rare Materials
 Each planet has  one of the following levels for rare materials:
 
@@ -45,6 +33,21 @@ After a discovery the actual chance is reset to the new basic chance (that chang
 
 ###### Energy*
 Almost all structure components depend on energy to work. This resource is not accumulated over turns but supplied and used during each round (in battle) or required to have a spaceship travel. Reactors of the future, however, are almost fully automated machines that do not require staff.
+
+
+## Scores
+###### Wisdom
+Wisdom attracts great leaders. The wisdom a player accumulates (`PLAYER.WISDOM`) symbolises his ability to see beyond the edge of his current understanding. Therefore, when employing a leader the wisdom reduces as the basis has changed to a higher level. Leaders themselves and the interaction with leaders has influence on the wisdom level of a player. Besides the benefits leaders provide wisdom also has positive influence on the players diplomatic reputation. 
+
+###### Knowledge
+Used to research technologies and discover rare materials.
+With each technology discovered it gets harder to discover the next.
+Similar with each rare material discovered it gets harder to discover the next.
+Harder means it will require more knowledge (points).
+
+Yet knowledge is a concept, it cannot be stockpiled. Instead research directly reduces the points still required to complete the technology under research (`PLAYER.BREAKTHROUGH`). 
+When research isn't completed (but changed to another technology) the progress is lost. Other models get to complicated with the way the tech-wheel works.
+
 
 ## Professions
 
