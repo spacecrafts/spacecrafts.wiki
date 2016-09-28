@@ -1,12 +1,11 @@
 This information should remind me how the game world is composed.
+It describes what the game data means and how it is connected.
 
-## Solar Systems
+## Planet Classes
+Files: `planet-class`
 
-A solar system has 3 zones:
-
-1. `h`ot (closest to the star)
-2. `e`cosphere (between hot and cold)
-3. `c`old (beyond the ice line)
-
-What type of planets can occur in which zone is controlled by the `planet-class` data.
-The `ZONE` component of a planet class is a list of the zones a planet may occur in.
+* `ZONE`: is a list of the zones a planet may occur in. A solar system has 3 zones: `h`ot (closest to the star), `e`cosphere and `c`old (beyond the ice line, that is where free floating water turns to ice).
+* `ABUNDANCE`: 1-7, higher is richer in chance of finding rare resources
+* `SIZE`: minimum and maximum relative diameters (1-50) for the class of planet
+* `RGB`: a typical average color
+* `SUFRACE`: a list of the possible properties of a planets surface
