@@ -13,7 +13,8 @@ A generation is a 12 `int` vector:
 * 1 likelihood of successors (percent)
 * 1 min age
 * 1 max age
-* 8 spread: max age neighbours
+* 8 spread: rgba delta per neighbour/direction (in +/- 100 percent)
+* 8 spread: max age per neighbour/direction
 
 The actual dying age of a generation is determined on birth between min and max age using pseudo random value.
 When born a generation is of age zero.
