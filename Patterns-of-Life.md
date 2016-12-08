@@ -2,7 +2,7 @@
 
 A pattern is a list of one or more generations.
 For technical reasons this is not handled as 2-dimensional array but as a 1-dimensional one.
-Since each generation has a fixed length of 12 values the pattern array has a length that is a multiple of 12.
+Since each generation has a fixed length the pattern array has a length that is a multiple of that.
 
 
 ### Generations
