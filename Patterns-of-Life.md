@@ -1,3 +1,10 @@
+### Patterns
+
+A pattern is a list of one or more generations.
+For technical reasons this is not handled as 2-dimensional array but as a 1-dimensional one.
+Since each generation has a fixed length of 12 values the pattern array has a length that is a multiple of 12.
+
+
 ### Generations
 
 A generation is a 12 `int` vector:
@@ -18,8 +25,3 @@ This is always of the next type of generation in the predefined list.
 The list wraps at the end.
 
 Endless patterns use generation that always spawn successors.
-
-
-### Patterns
-
-A pattern is a list of n generations.
