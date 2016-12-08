@@ -1,3 +1,5 @@
+### Generations
+
 A generation is a 12 `int` vector:
 
 * 1 rgba base color
@@ -16,3 +18,8 @@ This is always of the next type of generation in the predefined list.
 The list wraps at the end.
 
 Endless patterns use generation that always spawn successors.
+
+
+### Patterns
+
+A pattern is a list of n generations.
