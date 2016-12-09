@@ -15,16 +15,17 @@ A right arrow by expanding right, up and down with equal lifespan.
 And so forth.
 
 ### Properties
-(of an directed expansion)
+An expansion has 10 properties, each using a `int`. So it has a fix length of 10 `int`s.
 
-* direction
+* name (a letter)
+* rebirth (letter; of the expansion used when dying at the end of lifespan)
+* crossing (letter; of the expansion used when colliding with non-empty cells)
+* direction (8 surrounding cells are coded as 1-9 as on a keypad)
 * age (min-max; randomly picked in-between)
-* rebirth (as another expansion, when dying at the end of lifespan)
-* crossing (as another expansion, when colliding with already populated cells)
 * color (rgba base as computed when expanding to cell from cell before it)
 * color stretch (color changes when expanding; +/- 0-128 for rgba)
 * color variance (range of random changes to color; +/- 0-128 for rgba randomly picked in range 0-value)
-* color merge (how color is combined when drawing on non-empty cells, like overlay, burn, hue, etc.)
+* color merge (code, how color is combined when drawing on non-empty cells, like overlay, burn, hue, etc.)
 
 Expansions always die at the borders of the image.
 When expansions cross into themselves the expansion is just continued until it dies.
