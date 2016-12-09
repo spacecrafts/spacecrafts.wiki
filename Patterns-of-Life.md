@@ -21,6 +21,7 @@ Cell:
 * rebirth (letter; of the cell used when dying at the end of lifespan)
 * crossing (letter; of the cell used when colliding with non-empty cells)
 * spreads (for each of the 8 directions the name of the spread to use
+* rotation (a sequence of 5 clock wise rotations, each 1-8)
 
 Spread:
 * name (a letter or number)
@@ -29,7 +30,7 @@ Spread:
 * color stretch (color changes when spreading; +/- 0-128 for rgba)
 * color variance (range of random changes to color; +/- 0-128 for rgba randomly picked in range 0-value)
 * color merge (code, how color is combined when drawing on non-empty cells, like overlay, burn, hue, etc.)
-
+or
 Cells always die at the borders of the image.
 When cells cross as themselves the spread just continues as if no crossing occured.
 A cell is empty when its value is zero.
@@ -38,9 +39,9 @@ To draw transparent usw alpha 0 with any of rgb > 0.
 This allows to travel the image without paining by drawing 0. This can be used to spread to random starting points of larger patterns on the background.
 
 ### Examples
-A cell named _A_ with no rebirth or crossing 
+A cell named _A_ without rebirth, crossing or rotation
 ```
-['A'-- -1-1-1-1-]
+['A'-- -1-11-1- 00000]
 ```
 drawing a _cricle_ with radius 3 in red.
 ```
@@ -48,5 +49,5 @@ drawing a _cricle_ with radius 3 in red.
 ```
 `-` is used to indicate _no value_ - in practice 0 is used
 
-### Problems
-It is hard or impossible to define patterns that change spread direction each time they do spread. This is important for "natural" looks.
+### Rotation
+In practice the rotation is just a offset to the spreads vector so that the first spread might no longer be used for north west direction. So a rotation of zero has no effect and is a NOOP. A cell that lives longer than 5 cycles restarts its rotations from first one.
