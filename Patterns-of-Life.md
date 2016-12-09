@@ -13,3 +13,17 @@ A circle is formed by expanding up, down, left, right with equal lifespan.
 A cube is formed by expanding in to all 8 neighbors with equal lifespan.
 A right arrow by expanding right, up and down with equal lifespan.
 And so forth.
+
+### Properties
+(of an directed expansion)
+
+* direction
+* age (min-max; randomly picked in-between)
+* rebirth (as another expansion, when dying at the end of lifespan)
+* crossing (as another expansion, when colliding with already populated cells)
+* crossing behaviour (should this cross into another explantion or just continue? => self as crossing = continue)
+* color
+* color evolution (color changes when expanding)
+* color crossing (how color is combined when drawing on non-empty cells)
+
+Expansions always die at the borders of the image.
