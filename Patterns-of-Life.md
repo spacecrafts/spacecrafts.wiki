@@ -21,7 +21,7 @@ And so forth.
 * age (min-max; randomly picked in-between)
 * rebirth (as another expansion, when dying at the end of lifespan)
 * crossing (as another expansion, when colliding with already populated cells)
-* color
+* color (rgba base as computed when expanding to cell from cell before it)
 * color stretch (color changes when expanding; +/- 0-128 for rgba)
 * color variance (range of random changes to color; +/- 0-128 for rgba randomly picked in range 0-value)
 * color merge (how color is combined when drawing on non-empty cells, like overlay, burn, hue, etc.)
