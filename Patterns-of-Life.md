@@ -20,10 +20,10 @@ Cell:
 * name (a letter)
 * rebirth (letter; of the cell used when dying at the end of lifespan)
 * crossing (letter; of the cell used when colliding with non-empty cells)
-* 1-n spreads
+* spreads (for each of the 8 directions the name of the spread to use
 
 Spread:
-* direction (8 surrounding cells are coded as 1-9 as on a keypad)
+* name (a letter or number)
 * age (min-max; randomly picked in-between)
 * color (rgba base as computed when spreading to cell from cell before it)
 * color stretch (color changes when spreading; +/- 0-128 for rgba)
@@ -38,16 +38,12 @@ To draw transparent usw alpha 0 with any of rgb > 0.
 This allows to travel the image without paining by drawing 0. This can be used to spread to random starting points of larger patterns on the background.
 
 ### Examples
-A cell named _A_ with no rebirth or crossing drawing a _cricle_ with radius 3 in red.
+A cell named _A_ with no rebirth or crossing 
 ```
-[
- 'A' - -
- [2 3 3 #FFFF0000 #00000000 #00000000 1]
- [4 3 3 #FFFF0000 #00000000 #00000000 1]
- [6 3 3 #FFFF0000 #00000000 #00000000 1]
- [8 3 3 #FFFF0000 #00000000 #00000000 1]
- ,
- ...
-]
+['A'-- -1-1-1-1-]
+```
+drawing a _cricle_ with radius 3 in red.
+```
+[1 3 3 #FFFF0000 #00000000 #00000000 1]
 ```
 `-` is used to indicate _no value_ - in practice 0 is used
