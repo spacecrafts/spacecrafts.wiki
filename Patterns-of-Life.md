@@ -28,3 +28,7 @@ And so forth.
 
 Expansions always die at the borders of the image.
 When expansions cross into themselves the expansion is just continued until it dies.
+A cell is empty when its value is zero.
+To draw black usw alpha > 0.
+To draw transparent usw alpha 0 with any of rgb > 0.
+This allows to travel the image without paining by drawing 0. This can be used to spread to random starting points of larger patterns on the background.
