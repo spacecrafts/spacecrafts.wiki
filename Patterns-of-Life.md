@@ -17,20 +17,20 @@ And so forth.
 ### Properties
 
 Cell:
-* name (a letter)
-* rebirth (letter; of the cell used when dying at the end of lifespan)
-* crossing (letter; of the cell used when colliding with non-empty cells)
-* spreads (for each of the 8 directions the name of the spread to use
-* rotation (a sequence of 5 clock wise rotations, each 1-8)
+* code (a letter)
+* evolve (letter; refers to cell used when dying at the end of lifespan)
+* mix (letter; refers to cell used when mixing with other non-empty cells)
+* splits (for each of the 8 directions the code of the split to use)
+* moves (a sequence of 5 rotations, positive is clock wise)
 
-Spread:
-* name (a letter or number)
+Split:
+* code (ID letter or number)
 * age (min-max; randomly picked in-between)
 * color (rgba base as computed when spreading to cell from cell before it)
 * color stretch (color changes when spreading; +/- 0-128 for rgba)
 * color variance (range of random changes to color; +/- 0-128 for rgba randomly picked in range 0-value)
 * color merge (code, how color is combined when drawing on non-empty cells, like overlay, burn, hue, etc.)
-or
+
 Cells always die at the borders of the image.
 When cells cross as themselves the spread just continues as if no crossing occured.
 A cell is empty when its value is zero.
