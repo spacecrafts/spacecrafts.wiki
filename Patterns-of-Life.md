@@ -21,9 +21,9 @@ And so forth.
 * age (min-max; randomly picked in-between)
 * rebirth (as another expansion, when dying at the end of lifespan)
 * crossing (as another expansion, when colliding with already populated cells)
-* crossing behaviour (should this cross into another explantion or just continue? => self as crossing = continue)
 * color
 * color evolution (color changes when expanding)
 * color crossing (how color is combined when drawing on non-empty cells)
 
 Expansions always die at the borders of the image.
+When expansions cross into themselves the expansion is just continued until it dies.
