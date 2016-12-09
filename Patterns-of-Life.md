@@ -47,3 +47,6 @@ drawing a _cricle_ with radius 3 in red.
 [1 3 3 #FFFF0000 #00000000 #00000000 1]
 ```
 `-` is used to indicate _no value_ - in practice 0 is used
+
+### Problems
+It is hard or impossible to define patterns that change spread direction each time they do spread. This is important for "natural" looks.
