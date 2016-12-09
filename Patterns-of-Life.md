@@ -46,5 +46,8 @@ A cell named _A_ with no rebirth or crossing drawing a _cricle_ with radius 3 in
  [4 3 3 #FFFF0000 #00000000 #00000000 1]
  [6 3 3 #FFFF0000 #00000000 #00000000 1]
  [8 3 3 #FFFF0000 #00000000 #00000000 1]
+ ,
+ ...
+]
 ```
 `-` is used to indicate _no value_ - in practice 0 is used
