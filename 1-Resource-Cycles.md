@@ -60,6 +60,8 @@ The total will be multiplied with a cultural factor between (say) 0.5 and 2 that
 Some races have no culture concept and will always use a factor of 1. While this removes the struggle it also removes the possible benefit.
 A larger population will require more culture per turn.
 Culture is also useful as a "buffer" - idle workers can be made artist to boost culture, than will a nice buffer to for the targeted cultural level one can move all of them to other tasks with no immediate drawback.
+Leaders can demand a minimum cultural level. As a consequence some will never work for races without the culture concept.
+To make positioning more important the benefits of culture to the other professions could be only effective if the component cluster/bank is adjacent to a studio.
 
 ## Professions
 
@@ -70,7 +72,7 @@ Culture is also useful as a "buffer" - idle workers can be made artist to boost 
 - R researcher (research)
 - E explorer (searching)
 - S scholar (academy)
-- A artist
+- A artist (studio)
 
 These are arranged in an polygon with 6 corners.
 
