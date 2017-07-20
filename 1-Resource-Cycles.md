@@ -101,6 +101,8 @@ Technology might make farming possible on some more planets.
 For each resource there is a technology that allows to automate the work to some degree.
 Once discovered all components (newly build as well as existing) count as automated and provide the higher output figures.
 
+At some point population "satisfaction" might be introduced. Then automation decreases satisfaction.
+
 ###### Linkage
 When components of the same type are build next to each other they are linked together and provide a more efficient larger whole. The linkage are percent points gained for each component in a whole.
 The output of a whole is increased by the total percent points of whole. Fractions are floored.
