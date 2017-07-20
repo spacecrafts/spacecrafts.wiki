@@ -1,3 +1,9 @@
+The races are the core of the games diversity and large scale re-playability. 
+
+They (should) allow to play the usual militant, command and conquer galactic empire but also other well known roles like a intergalactic trace alliance, a space "pirates" syndicate or a resistance group.
+
+These (should) play quite different as they have different strength and weaknesses given through the choices made during characterisation. An empire always has to defend against many enemies on military, economic and cultural level while pirates lack much "area" to attack in usual ways. Empires are limited by their bounds while other types can thrive among them.
+
 ## Characterisation
 At the start of a game each player characterises the race played by making a couple of choices about their properties.
 
