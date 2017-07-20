@@ -37,6 +37,7 @@ One out of
 - negotiating
 - creative
 - ruthless
+- artistic
 
 ###### Organism
 The usual race is biological. 
