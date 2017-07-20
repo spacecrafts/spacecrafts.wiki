@@ -1,10 +1,10 @@
 ## Resource-Related Components
 
-_Require:_ **B**uilding costs (Structure), **E**xpenditure (Energy), **S**taff
+_Require:_ **B**uilding costs (Structure), (Energy) **U**sage, **S**taff
 
 _Provide:_ **P**roduction, **F**ood, **R**are Materials, **K**nowledge, **W**isdom, **H**ousing, **E**nergy, **L**inkage, **C**ulture
 
-| Name        | B | E | S | P        | F        | R        | K        | W        | H | E | L | C |
+| Name        | B | U | S | P        | F        | R        | K        | W        | H | E | L | C |
 |-------------|---|---|---|:--------:|:--------:|:--------:|:--------:|:--------:|---|---|---|---|
 | Yard        | 5 | 3 | 0 | 2/2 _4/4_|          |          |          |          |   |   | - |   |
 | Yard Worker | 0 | 1 | 1 | 1/0 _2/0_|          |          |          |          |   |   | - |   |
