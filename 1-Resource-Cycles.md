@@ -51,10 +51,20 @@ When research isn't completed (but changed to another technology) the progress i
 ###### Reputation
 A players reputations results from its actions. Technologies, leaders and such do raise the reputation, inconsistent actions lower it.  
 
+
+###### Culture
+Culture is a per planet value that captures the "shape" of its population. 
+While bad events or poor conditions decrease culture, artists can improve it.
+A better culture increases the efficiency of the other professions.
+The total will be multiplied with a cultural factor between (say) 0.5 and 2 that depends on a cultural level.
+Some races have no culture concept and will always use a factor of 1. While this removes the struggle it also removes the possible benefit.
+A larger population will require more culture per turn.
+Culture is also useful as a "buffer" - idle workers can be made artist to boost culture, than will a nice buffer to for the targeted cultural level one can move all of them to other tasks with no immediate drawback.
+
 ## Professions
 
 6+1 professions:
-- C worker (construction)
+- C craftsman (construction)
 - F farmer (food)
 - M miner (mining)
 - R researcher (research)
