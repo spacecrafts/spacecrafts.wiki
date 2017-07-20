@@ -1,3 +1,7 @@
+Leaders an element to the mostly strategic game that cannot be enforced.
+Which leader turns or ends up where is good or bad "luck".
+Still the player can do something about it by focusing its effort on generating leadership points (LP).
+
 List of ideas:
 - each race has an account for leadership points (LP)
 - a higher amount attracts more leaders
@@ -11,3 +15,8 @@ List of ideas:
 - each player has a "available leaders" view having up to X (about 5) leaders, rate they appear and leave depends on LPs
 - player gets info when new leader has been attracted 
 
+### Ransom Leaders
+An attracted leader that is employed by another player can be ransomed by paying LPs.
+An offer is made. The player might accept the offer, then the points are transferred. 
+If the offer outgrows the LPs of the employing player the offer must be accepted.
+This allows very strong LP players to weaken their competitors without war.
