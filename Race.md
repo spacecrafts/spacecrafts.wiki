@@ -27,30 +27,35 @@ One out of
 - empire/kingdom (lower limit for allies; ...)
 
 ###### Culture
-One of
-- belligerent
+(need to group the below so it makes sense)
+- aggressive
 - pacific
 - virtuous
 - curious
 - diverse
+- honourable
+- negotiating
+- creative
+- ruthless
 
 ###### Organism
 The usual race is biological. 
-Other are clearly more specialised and most likely weaker or harder to play.
+Others are clearly more specialised and most likely weaker or harder to play.
 
 - cellular (biological)
  - green and water planets allow farming
  - most flexible trait composition
 - metallic (robotic)
  - use energy as "food" => each population unit requires 1 energy (worker without energy simply do not work)
- - regen-bay as housing
  - population growth is a component build
+ - does not require housing (but some special construction to do maintenance or in connection with construction yard)
  - stronger troops
  - cannot be "creative"
 - cyborg (biological + robotic) 
  - cannot use farms
  - must chose automation as characteristic technology branch 
  - slightly stronger troops
+ - regen-bay as housing (should require "less" housing)
 - mineral
  - only rocky/mineral-bearing planets allow "farming"
  - do not need energy corridors (hence cannot be entered but also cannot enter themselves)
