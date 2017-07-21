@@ -5,24 +5,25 @@ _Require:_ **B**uilding costs (Structure), (Energy) **U**sage, **S**taff
 _Provide:_ **P**roduction, **F**ood, **R**are Materials, **K**nowledge, **W**isdom, **H**ousing, **E**nergy, **L**inkage, **C**ulture
 
 | Name        | B | U | S | P        | F        | R        | K        | W        | H | E | L | C |
-|-------------|---|---|---|:--------:|:--------:|:--------:|:--------:|:--------:|---|---|---|---|
-| Yard        | 5 | 3 | 0 | 2/2 _4/4_|          |          |          |          |   |   | - |   |
-| Yard Worker | 0 | 1 | 1 | 1/0 _2/0_|          |          |          |          |   |   | - |   |
-| Biosphere   | 2 | 2 | 1 |          | 2/1 _2/2_|          |          |          | 2 |   | 3%|   |
-| Farm        | 2 | 1 | 1 |          | 4/0 _4/2_|          |          |          |   |   | 2%|   |
-| Dome        | 5 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 |   | 3%|   |
-| Mine        | 3 | 3 | 1 |          |          | 3/0 _5/0_|          |          |   |   | 8%|   |
-| Lab         | 3 | 3 | 1 |          |          |          | 2/0 _4/0_|          |   |   | 3%|   |
-| Academy     | 3 | 2 | 1 |          |          |          |          | 2/0 _4/0_|   |   | 3%| 1 |
-| Studio      | 2 | 0 | 1 |          |          |          |          |          |   |   | 5%| 3 |
-| Regen-bay*  | 2 | 3 | 0 |          |          |          |          |          | 2 |   | 1%|   |
-| Fuel cell   | 1 | - | - |          |          |          |          |          |   | 9 | 1%|   |
-| Fusion Core | 2 | - | - |          |          |          |          |          |   | 7 | 3%|   |
-| Extractor   | 3 | - | - |          |          |          |          |          |   | 6 | 5%|   |
+|-------------|---|---|---|:--------:|:--------:|:--------:|:--------:|:--------:|---|---|---|------|
+| Yard        | 5 | 3 | 0 | 2/2 _4/4_|          |          |          |          |   |   | - | -1** |
+| Yard Worker | 0 | 1 | 1 | 1/0 _2/0_|          |          |          |          |   |   | - | -1** |
+| Biosphere   | 2 | 2 | 1 |          | 2/1 _2/2_|          |          |          | 2 |   | 3%|      |
+| Farm        | 2 | 1 | 1 |          | 4/0 _4/2_|          |          |          |   |   | 2%|      |
+| Dome        | 5 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 |   | 3%| -1** |
+| Mine        | 3 | 3 | 1 |          |          | 3/0 _5/0_|          |          |   |   | 8%|      |
+| Lab         | 3 | 3 | 1 |          |          |          | 2/0 _4/0_|          |   |   | 3%|      |
+| Academy     | 3 | 2 | 1 |          |          |          |          | 2/0 _4/0_|   |   | 3%| +1   |
+| Studio      | 2 | 0 | 1 |          |          |          |          |          |   |   | 5%| +5   |
+| Regen-bay*  | 2 | 3 | 0 |          |          |          |          |          | 2 |   | 1%|      |
+| Fuel cell   | 1 | - | - |          |          |          |          |          |   | 9 | 1%|      |
+| Fusion Core | 2 | - | - |          |          |          |          |          |   | 7 | 3%|      |
+| Extractor   | 3 | - | - |          |          |          |          |          |   | 6 | 5%|      |
 
 (figures: with-worker/without _automated-with-worker/without_)
 
 _*_ = robotic races use these instead of biospheres, farms and domes
+_**_ = decreases culture when automated
 
 
 ## Weapons
