@@ -67,9 +67,9 @@ Leaders can demand a minimum cultural level. As a consequence some will never wo
 Culture factor could be between 0.5 and 1.5 in 0.1 steps. Or in percentages 50%-150% in 10% steps.
 To make positioning more important work places next to a studio get a factor one level (10%) higher than the overall cultural level. The size of the buffer is relative to the population size and level.
 
-    buffer-size = population * abs(level)
+    culture-level-capacity = population * abs(culture-level)
 
-(where level is 0 for 100%, 1 for +/- 10%, 2 for +/- 20% and so forth)
+(where culture-level is 0 for 100%, 1 for +/- 10%, 2 for +/- 20% and so forth)
 
 ## Professions
 
