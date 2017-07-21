@@ -61,11 +61,15 @@ While bad events or poor conditions (the lack of culture) decrease culture level
 
 Some races have no culture concept and will always use a factor of 1. While this removes the struggle it also removes the possible benefit.
 Culture is also useful as a "buffer" - idle workers can be made artist to boost culture, than will a nice buffer to for the targeted cultural level one can move all of them to other tasks with no immediate drawback.
-The size of the buffer is relative to the population size (maybe simply 1 per inhabitant) so larger populations require more culture per turn to fill the buffer at same rate.
+
 Leaders can demand a minimum cultural level. As a consequence some will never work for races without the culture concept.
 
 Culture factor could be between 0.5 and 1.5 in 0.1 steps. Or in percentages 50%-150% in 10% steps.
-To make positioning more important work places next to a studio get a factor one level (10%) higher than the overall cultural level.
+To make positioning more important work places next to a studio get a factor one level (10%) higher than the overall cultural level. The size of the buffer is relative to the population size and level.
+
+    buffer-size = population * abs(level)
+
+(where level is 0 for 100%, 1 for +/- 10%, 2 for +/- 20% and so forth)
 
 ## Professions
 
