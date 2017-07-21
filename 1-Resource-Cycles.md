@@ -53,9 +53,11 @@ A players reputations results from its actions. Technologies, leaders and such d
 
 
 ###### Culture
-Culture is a per planet value that captures the "shape" of its population. 
-While bad events or poor conditions decrease culture, artists can improve it.
-A better culture increases the efficiency of the other professions.
+Culture is a per planet figure that captures the "cultural shape" of its population.
+This reflects the sophistication in art, food, music, traditions and so on.
+So a studio represents an artists atelier as well as a good restaurant, a bar or night club and so forth. 
+
+While bad events or poor conditions (the lack of culture) decrease culture level, studios can be build and "staffed" to improve it. Better culture then increases the efficiency of the other professions as people live happier more satisfied lives what makes them more cooperating and productive. 
 
 Some races have no culture concept and will always use a factor of 1. While this removes the struggle it also removes the possible benefit.
 A larger population will require more culture per turn.
