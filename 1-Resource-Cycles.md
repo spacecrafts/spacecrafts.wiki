@@ -53,7 +53,7 @@ A players reputations results from its actions. Technologies, leaders and such d
 
 
 ###### Culture
-Culture is a per planet figure that captures the "cultural shape" of its population.
+Culture is a per planet figure that captures the "mental shape" of its population.
 This reflects the sophistication in art, food, music, traditions and so on.
 So a studio represents an artists atelier as well as a good restaurant, a bar or night club and so forth. 
 
@@ -70,6 +70,11 @@ To make positioning more important work places next to a studio get a factor one
     culture-level-capacity = population * abs(culture-level)
 
 (where culture-level is 0 for 100%, 1 for +/- 10%, 2 for +/- 20% and so forth)
+
+Thereby with growing population it requires more cultural components or other benefits (like leaders) not slow down increase in culture. With automation some professions have negative influence on culture that has to be balanced out.
+
+When colonies are created the culture has a 10% boost (for cultural races).
+When colonies are captured the culture is reset to -50%. 
 
 ## Professions
 
