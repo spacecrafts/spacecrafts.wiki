@@ -74,7 +74,8 @@ To make positioning more important work places next to a studio get a factor one
 Thereby with growing population it requires more cultural components or other benefits (like leaders) not slow down increase in culture. With automation some professions have negative influence on culture that has to be balanced out.
 
 When colonies are created the culture has a 10% boost (for cultural races).
-When colonies are captured the culture is reset to -50%. 
+When colonies are captured the culture is negated (if positive) or set to -50% (if negative already).
+The more culture the higher the "resistance" of the population.  
 
 ## Professions
 
