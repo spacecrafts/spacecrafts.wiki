@@ -17,9 +17,9 @@ _Provide:_ **P**roduction, **F**ood, **R**are Materials, **K**nowledge, **W**isd
 | Lab         | 3 | 3 | 1 |          |          |          | 2/0 _4/0_|          |   |   | 3%| -1** |
 | Academy     | 3 | 2 | 1 |          |          |          |          | 2/0 _4/0_|   |   | 3%| +2   |
 | Studio      | 2 | 0 | 1 |          |          |          |          |          |   |   | 5%| +5   |
-| Fuel cell   | 1 | - | - |          |          |          |          |          |   | 9 | 1%|      |
-| Fusion Core | 2 | - | - |          |          |          |          |          |   | 7 | 3%|      |
-| Extractor   | 3 | - | - |          |          |          |          |          |   | 6 | 5%|      |
+| Fuel cell   | 2 | - | - |          |          |          |          |          |   | 9 | 1%|      |
+| Fusion Core | 3 | - | - |          |          |          |          |          |   | 7 | 3%|      |
+| Extractor   | 4 | - | - |          |          |          |          |          |   | 6 | 5%|      |
 
 (figures: with-worker/without _automated-with-worker/without_)
 
@@ -39,9 +39,9 @@ _Provides_: **F**ire delay, **D**amage, **M**odifier (Damage), **V**elocity, **W
 | 4 | Plasma torpedo    | missile | 4 | 1 |    3 | 2 | 3 |    30 |       | 3 |   | 0% |
 | 1 | Armoury           | add-on  | 1 | - | -    |   |   |       |  100  |   | 8 |    |
 | 4 | X-Armoury         | add-on  | 1 | 1 | -    |   |   |       |  150  |   | 8 |    |
-| 2 | Mass-cannon       | mass    | 1 | - | -    | 1 | 2 |     6 |       | 2 |   | 3% |
-| 3 | Particle-cannon   | mass    | 2 | - |    3 | - | 1 |     8 |       | 5 |   | 1% |
-| 4 | Plasma-cannon     | mass    | 3 | 1 |    3 | 1 | 2 |    10 |       | 4 |   | 4% |
+| 2 | Mass-cannon       | mass    | 2 | - | -    | 1 | 2 |     6 |       | 2 |   | 3% |
+| 3 | Particle-cannon   | mass    | 3 | - |    3 | - | 1 |     8 |       | 5 |   | 1% |
+| 4 | Plasma-cannon     | mass    | 4 | 1 |    3 | 1 | 2 |    10 |       | 4 |   | 4% |
 | 2 | Laser             | beam    | 2 | - |  1-8 | - | 1 |   1-8 |       | 9 |   | 3% |
 | 3 | Phaser            | beam    | 3 | 1 | 1-12 | - | 1 |  1-12 |       | 8 |   | 3% |
 | 4 | Disruptor         | beam    | 4 | 2 | 1-16 | - | 1 |  1-16 |       | 7 |   | 2% |
