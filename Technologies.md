@@ -30,7 +30,7 @@ This mechanics reflect two principles:
 
 The 8 branches are (in clockwise order)
 
-* **Mining & Trading** (rare materials detection, mining and storage; trading)
+* **Resources** (rare materials detection, mining and storage; trading)
 * **Energy** (energy, drives, ...blur and cover fields?)
 * **Population** (farming, housing, leaders ...; about the capacity)
 * **Defence** (shields and other equipment to help survive)
