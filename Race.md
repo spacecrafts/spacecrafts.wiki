@@ -55,14 +55,14 @@ Others are clearly more specialised and most likely weaker or harder to play.
 - metallic (robotic)
  - use energy as "food" => each population unit requires 1 energy (worker without energy simply do not work)
  - population growth is a component build
- - does not require housing (but some special construction to do maintenance or in connection with construction yard)
+ - housing via warehouse
  - stronger troops
  - cannot be "creative"
 - cyborg (biological + robotic) 
  - cannot use farms
  - must chose automation as characteristic technology branch 
  - slightly stronger troops
- - regen-bay as housing (should require "less" housing)
+ - regen-bay as housing
 - mineral
  - only rocky/mineral-bearing planets allow "farming"
  - do not need energy corridors (hence cannot be entered but also cannot enter themselves)
