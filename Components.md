@@ -13,6 +13,7 @@ _Provide:_ **P**roduction, **F**ood, **R**are Materials, **K**nowledge, **W**isd
 | Dome        | 5 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 |   | 3%| -1** |
 | Farm        | 2 | 1 | 1 |          | 4/0 _4/2_|          |          |          |   |   | 2%| +1   |
 | Regen-bay*  | 2 | 4 | 0 |          |          |          |          |          | 3 |   | 1%|      |
+| Warehouse*  | 3 | 4 | 0 |          |          |          |          |          | 4 |   | 1%|      |
 | Mine        | 3 | 3 | 1 |          |          | 3/0 _5/0_|          |          |   |   | 8%| -1** |
 | Lab         | 3 | 3 | 1 |          |          |          | 2/0 _4/0_|          |   |   | 3%| -1** |
 | Academy     | 3 | 2 | 1 |          |          |          |          | 2/0 _4/0_|   |   | 3%| +2   |
@@ -23,7 +24,7 @@ _Provide:_ **P**roduction, **F**ood, **R**are Materials, **K**nowledge, **W**isd
 
 (figures: with-worker/without _automated-with-worker/without_)
 
-_*_ = robotic races use these instead of biospheres, farms and domes
+_*_ = cyborg (bay) /robotic (warehouse) races use these instead of biospheres, farms and domes
 
 _**_ = decreases culture when automated
 
