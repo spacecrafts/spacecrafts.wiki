@@ -133,7 +133,7 @@ The output of a whole is increased by the total percent points of whole. Fractio
 For example 2 dome components provide 
 
     food:    4x3 + 4x3%x(4x3) = 12 + (12%*12) = 12 + 1,44 => 12 + 1 = 13
-    housing: 2x2 + 2x3%x(2x2) = 4 + (4%*4) = 4 + 0,16 => 4 + 0 = 4
+    housing: 2x2 + 2x3%x(2x2) = 4 + (6%*4) = 4 + 0,24 => 4 + 0 = 4
 
 Using linkage all of the maximal 1024 components can be staffed using about 12% of the population for domes/biospheres.
 Without utilising linkage this would obviously require exactly 50% of the space and workforce as each provides housing for 2 population units.
