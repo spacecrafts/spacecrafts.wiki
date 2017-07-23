@@ -19,7 +19,7 @@ _Provide:_ **P**roduction, **F**ood, **R**are Materials, **K**nowledge, **W**isd
 | Lab         | 3 | 3 | 1 |          |          |          | 2/0 _4/0_|          |   |   | 3%| -1** |
 | Academy     | 3 | 2 | 1 |          |          |          |          | 2/0 _4/0_|   |   | 3%| +2   |
 | Studio      | 2 | 0 | 1 |          |          |          |          |          |   |   | 5%| +5   |
-| Gangway     | 1 | 0 | 0 |          |          |          |          |          |   |   |   |      |
+| Gangway     | 1 | 0 | 0 |          |          |          |          |          |   |***|   |      |
 | Fuel cell   | 2 | - | - |          |          |          |          |          |   | 9 | 1%|      |
 | Fusion Core | 3 | - | - |          |          |          |          |          |   | 7 | 3%|      |
 | Extractor   | 4 | - | - |          |          |          |          |          |   | 6 | 5%|      |
@@ -30,6 +30,7 @@ _*_ = cyborg (bay) /robotic (warehouse) races use these instead of biospheres, f
 
 _**_ = decreases culture when automated
 
+_***_ = connects energy generators to energy consumers
 
 ## Weapons
 _Requires_: **T**ech-evel, **B**uilding costs (Structure), **R**are materials, **C**onsumption (Energy), **A**mmunition (used)
