@@ -31,13 +31,13 @@ This mechanics reflect two principles:
 The 8 branches are (in clockwise order)
 
 * **Mining & Trading** (rare materials detection, mining and storage; trading)
-* **Power** (energy, drives, ...blur and cover fields?)
+* **Energy** (energy, drives, ...blur and cover fields?)
 * **Population** (farming, housing, leaders ...; about the capacity)
-* **Survival** (shields and other equipment to help survive)
+* **Defence** (shields and other equipment to help survive)
 * **Construction** (materials, armour... ; about the size and the strength)
 * **Intelligence** (computers, espionage, scanners, communication, ...)
 * **Automation** (about the speed or prod-points/worker, robotics, ...)
-* **Military** (beams, mass-catapults, rockets)
+* **Attack** (beams, mass-catapults, rockets)
 
 
 Their order is of importance as it influences what branches are related to each other and thereby easier to integrate into a strategy.
