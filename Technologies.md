@@ -32,10 +32,10 @@ The 8 branches are (in clockwise order)
 
 * **Resources** (rare materials detection, mining and storage; trading)
 * **Energy** (energy, drives, ...blur and cover fields?)
-* **Population** (farming, housing, leaders ...; about the capacity)
+* **Intelligence** (computers, espionage, scanners, communication, ...)
 * **Defence** (shields and other equipment to help survive)
 * **Construction** (materials, armour... ; about the size and the strength)
-* **Intelligence** (computers, espionage, scanners, communication, ...)
+* **Population** (farming, housing, leaders ...; about the capacity)
 * **Automation** (about the speed or prod-points/worker, robotics, ...)
 * **Attack** (beams, mass-catapults, rockets)
 
