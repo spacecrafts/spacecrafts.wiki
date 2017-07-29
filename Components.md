@@ -9,7 +9,7 @@ _Provide:_ **P**roduction, **F**ood, **R**are Materials, **K**nowledge, **W**isd
 | Frame       | 1 | - | - |          |          |          |          |          |   |   |   |      |
 | Yard        | 5 | 3 | 0 | 2/2 _4/4_|          |          |          |          |   |   | - | -1** |
 | Yard Worker | 0 | 1 | 1 | 1/0 _2/0_|          |          |          |          |   |   | - | -1** |
-| Factory Floor| 3| 2 | 1 | 1/0 _2/0_|          |          |          |          |   |   |   |      |
+| Engineering Deck | 2 | 2 | 1 | 2/0 |          |          |          |          |   |   |   |      |
 | Biosphere   | 2 | 2 | 1 |          | 2/1 _2/2_|          |          |          | 2 |   | 3%|      |
 | Dome        | 5 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 |   | 3%| -1** |
 | Farm        | 2 | 1 | 1 |          | 4/0 _4/2_|          |          |          |   |   | 2%| +1   |
