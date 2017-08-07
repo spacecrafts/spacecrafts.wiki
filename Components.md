@@ -13,7 +13,7 @@ _Provide:_ **P**roduction, **F**ood, **R**are Materials, **K**nowledge, **W**isd
 | Biosphere   | 2 | 2 | 1 |          | 2/1 _2/2_|          |          |          | 2 |   | 3%|      |
 | Dome        | 5 | 3 | 1 |          | 3/1 _4/2_|          |          |          | 2 |   | 3%| -1** |
 | Farm        | 2 | 1 | 1 |          | 4/0 _4/2_|          |          |          |   |   | 2%| +1   |
-| Earthship   | 2 | 1 | 1 | 1        | 1        | 1        | 1        | 1        | 1 | 1 | - | +1   | 
+| Earthship   | 2 | 1 | 1 | 1        | 1        | -        | 1        | 1        | 1 | 1 | - | +1   | 
 | Cyber-nursery| 3| 2 | 1 |          | 2/0 _4/0_|          |          |          |   |   | 1%|      |
 | Regen-bay*  | 2 | 4 | 0 |          |          |          |          |          | 3 |   | 1%|      |
 | Warehouse*  | 3 | 4 | 0 |          |          |          |          |          | 4 |   | 1%|      |
