@@ -121,22 +121,4 @@ One unit of population is used to work in a certain profession.
 Farms can only be build on planets suitable for the race.
 Technology might make farming possible on some more planets.
 
-###### Automation
-For each resource there is a technology that allows to automate the work to some degree.
-Once discovered all components (newly build as well as existing) count as automated and provide the higher output figures.
-
-Automation decreases the culture. 
-
-###### Linkage
-When components of the same type are build next to each other they are linked together and provide a more efficient larger whole. The linkage are percent points gained for each component in a whole.
-The output of a whole is increased by the total percent points of whole. Fractions are floored.
-For example 2 dome components provide 
-
-    food:    4x3 + 4x3%x(4x3) = 12 + (12%*12) = 12 + 1,44 => 12 + 1 = 13
-    housing: 2x2 + 2x3%x(2x2) = 4 + (6%*4) = 4 + 0,24 => 4 + 0 = 4
-
-Using linkage all of the maximal 1024 components can be staffed using about 12% of the population for domes/biospheres.
-Without utilising linkage this would obviously require exactly 50% of the space and workforce as each provides housing for 2 population units.
-
-
 
